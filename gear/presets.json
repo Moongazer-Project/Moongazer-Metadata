@@ -1,7 +1,7 @@
 {
   "Aino": [
     {
-      "id": "gg-Fwtnzqm",
+      "id": "mg-Aino-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "entry": "满辉绽放伤害",
       "mains": {
@@ -25,7 +25,7 @@
       }
     },
     {
-      "id": "gg-FwtZU5m",
+      "id": "mg-Aino-Instructor",
       "set": "Instructor",
       "entry": "满辉绽放伤害",
       "mains": {
@@ -51,7 +51,7 @@
   ],
   "Albedo": [
     {
-      "id": "gg-6m8bXCe",
+      "id": "mg-Albedo-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -74,7 +74,7 @@
       }
     },
     {
-      "id": "gg-6m8oti8",
+      "id": "mg-Albedo-GoldenTroupe",
       "set": "GoldenTroupe",
       "mains": {
         "sands": [
@@ -99,7 +99,7 @@
   ],
   "Alhaitham": [
     {
-      "id": "gg-9gPh_mu",
+      "id": "mg-Alhaitham-GildedDreams",
       "set": "GildedDreams",
       "mains": {
         "sands": [
@@ -126,7 +126,7 @@
   ],
   "Alyosha": [
     {
-      "id": "gg-K8yw4km",
+      "id": "mg-Alyosha-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -157,7 +157,7 @@
   ],
   "Amber": [
     {
-      "id": "gg-2679SmG",
+      "id": "mg-Amber-NoblesseOblige",
       "set": "NoblesseOblige",
       "entry": "weights",
       "mains": {
@@ -180,7 +180,7 @@
   ],
   "Anastasya": [
     {
-      "id": "gg-gt73An2",
+      "id": "mg-Anastasya-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -207,7 +207,7 @@
   ],
   "AratakiItto": [
     {
-      "id": "gg-59i4o0O",
+      "id": "mg-AratakiItto-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -232,7 +232,7 @@
   ],
   "Arlecchino": [
     {
-      "id": "gg-CRMdwFO",
+      "id": "mg-Arlecchino-FragmentOfHarmonicWhimsy",
       "set": "FragmentOfHarmonicWhimsy",
       "mains": {
         "sands": [
@@ -258,7 +258,7 @@
   ],
   "Baizhu": [
     {
-      "id": "gg-AFftZXW",
+      "id": "mg-Baizhu-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "mains": {
         "sands": [
@@ -280,7 +280,7 @@
   ],
   "Barbara": [
     {
-      "id": "gg-50OF-G0",
+      "id": "mg-Barbara-SongOfDaysPast",
       "set": "SongOfDaysPast",
       "mains": {
         "sands": [
@@ -302,7 +302,7 @@
   ],
   "Beidou": [
     {
-      "id": "gg-1gB4N7m",
+      "id": "mg-Beidou-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -328,7 +328,7 @@
   ],
   "Bennett": [
     {
-      "id": "gg-3iZg9WG",
+      "id": "mg-Bennett-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -349,7 +349,7 @@
   ],
   "Candace": [
     {
-      "id": "gg-8oXICGG",
+      "id": "mg-Candace-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -371,7 +371,7 @@
   ],
   "Chasca": [
     {
-      "id": "gg-DuV6n-u",
+      "id": "mg-Chasca-ObsidianCodex",
       "set": "ObsidianCodex",
       "mains": {
         "sands": [
@@ -397,7 +397,7 @@
       }
     },
     {
-      "id": "gg-DuU-PN8",
+      "id": "mg-Chasca-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "E追影弹伤害",
       "mains": {
@@ -426,7 +426,7 @@
   ],
   "Chevreuse": [
     {
-      "id": "gg-Bs6RhWm",
+      "id": "mg-Chevreuse-SongOfDaysPast",
       "set": "SongOfDaysPast",
       "mains": {
         "sands": [
@@ -446,7 +446,7 @@
       }
     },
     {
-      "id": "gg-Bs6GdWG",
+      "id": "mg-Chevreuse-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -468,7 +468,7 @@
   ],
   "Chiori": [
     {
-      "id": "gg-CI2ZrC8",
+      "id": "mg-Chiori-GoldenTroupe",
       "set": "GoldenTroupe",
       "mains": {
         "sands": [
@@ -491,7 +491,7 @@
       }
     },
     {
-      "id": "gg-CI2MXIG",
+      "id": "mg-Chiori-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -516,7 +516,7 @@
   ],
   "Chongyun": [
     {
-      "id": "gg-6TWYeGG",
+      "id": "mg-Chongyun-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -542,7 +542,7 @@
   ],
   "Citlali": [
     {
-      "id": "gg-EB7CPkm",
+      "id": "mg-Citlali-ScrollOfTheHeroOfCinderCity-support",
       "set": "ScrollOfTheHeroOfCinderCity",
       "role": "support",
       "entry": "weights",
@@ -566,7 +566,7 @@
       }
     },
     {
-      "id": "gg-EB6ymmG",
+      "id": "mg-Citlali-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "entry": "weights",
       "mains": {
@@ -589,7 +589,7 @@
       }
     },
     {
-      "id": "gg-EB7CPu8",
+      "id": "mg-Citlali-ScrollOfTheHeroOfCinderCity-damage",
       "set": "ScrollOfTheHeroOfCinderCity",
       "role": "damage",
       "entry": "Q释放融化伤害",
@@ -620,7 +620,7 @@
   ],
   "Clorinde": [
     {
-      "id": "gg-CagguVO",
+      "id": "mg-Clorinde-FragmentOfHarmonicWhimsy",
       "set": "FragmentOfHarmonicWhimsy",
       "mains": {
         "sands": [
@@ -647,7 +647,7 @@
   ],
   "Collei": [
     {
-      "id": "gg-83zAzIG",
+      "id": "mg-Collei-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "mains": {
         "sands": [
@@ -673,7 +673,7 @@
   ],
   "Columbina": [
     {
-      "id": "gg-IhqgSam",
+      "id": "mg-Columbina-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "mains": {
         "sands": [
@@ -697,7 +697,7 @@
       }
     },
     {
-      "id": "gg-IhqgrEu",
+      "id": "mg-Columbina-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
       "mains": {
         "sands": [
@@ -723,7 +723,7 @@
   ],
   "Cyno": [
     {
-      "id": "gg-8fDUqIu",
+      "id": "mg-Cyno-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -751,7 +751,7 @@
       }
     },
     {
-      "id": "gg-8fDNC0u",
+      "id": "mg-Cyno-GildedDreams",
       "set": "GildedDreams",
       "entry": "Q状态·一轮普攻5A+QTE超激化总伤害",
       "mains": {
@@ -782,7 +782,7 @@
   ],
   "Dahlia": [
     {
-      "id": "gg-FUxQxmG",
+      "id": "mg-Dahlia-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -804,7 +804,7 @@
   ],
   "Danica": [
     {
-      "id": "gg-gt73Da1",
+      "id": "mg-Danica-HeartOfTheFurnace",
       "set": "HeartOfTheFurnace",
       "mains": {
         "sands": [
@@ -826,7 +826,7 @@
       }
     },
     {
-      "id": "gg-gt73Da2",
+      "id": "mg-Danica-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -852,7 +852,7 @@
   ],
   "Dehya": [
     {
-      "id": "gg-9z1cYXm",
+      "id": "mg-Dehya-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "entry": "weights",
       "mains": {
@@ -872,7 +872,7 @@
       }
     },
     {
-      "id": "gg-9z1jlpe",
+      "id": "mg-Dehya-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -899,7 +899,7 @@
       }
     },
     {
-      "id": "gg-9z1oNNG",
+      "id": "mg-Dehya-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
       "entry": "weights",
       "mains": {
@@ -922,7 +922,7 @@
   ],
   "Diluc": [
     {
-      "id": "gg-6AuW4ou",
+      "id": "mg-Diluc-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
       "mains": {
         "sands": [
@@ -948,7 +948,7 @@
   ],
   "Diona": [
     {
-      "id": "gg-6KCVg-m",
+      "id": "mg-Diona-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -970,7 +970,7 @@
   ],
   "Dori": [
     {
-      "id": "gg-8DH6JGG",
+      "id": "mg-Dori-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -992,7 +992,7 @@
   ],
   "Durin": [
     {
-      "id": "gg-GMpinGG",
+      "id": "mg-Durin-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -1024,7 +1024,7 @@
       }
     },
     {
-      "id": "gg-GMpxfA8",
+      "id": "mg-Durin-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -1058,7 +1058,7 @@
   ],
   "Emilie": [
     {
-      "id": "gg-D0cqE68",
+      "id": "mg-Emilie-UnfinishedReverie",
       "set": "UnfinishedReverie",
       "mains": {
         "sands": [
@@ -1080,7 +1080,7 @@
       }
     },
     {
-      "id": "gg-D0cm1oG",
+      "id": "mg-Emilie-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "mains": {
         "sands": [
@@ -1104,7 +1104,7 @@
   ],
   "Escoffier": [
     {
-      "id": "gg-F2_UEGG",
+      "id": "mg-Escoffier-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "mains": {
         "sands": [
@@ -1131,7 +1131,7 @@
   ],
   "Eula": [
     {
-      "id": "gg-xcsD2O",
+      "id": "mg-Eula-PaleFlame",
       "set": "PaleFlame",
       "mains": {
         "sands": [
@@ -1156,7 +1156,7 @@
   ],
   "Faruzan": [
     {
-      "id": "gg-9ETNhR8",
+      "id": "mg-Faruzan-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -1181,7 +1181,7 @@
   ],
   "Fischl": [
     {
-      "id": "gg-5SKO7S8",
+      "id": "mg-Fischl-GoldenTroupe",
       "set": "GoldenTroupe",
       "mains": {
         "sands": [
@@ -1206,7 +1206,7 @@
       }
     },
     {
-      "id": "gg-5SKSiQ8",
+      "id": "mg-Fischl-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -1233,7 +1233,7 @@
   ],
   "Flins": [
     {
-      "id": "gg-G4BqW-O",
+      "id": "mg-Flins-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
       "mains": {
         "sands": [
@@ -1261,7 +1261,7 @@
   ],
   "Freminet": [
     {
-      "id": "gg-Aqw0M2O",
+      "id": "mg-Freminet-PaleFlame",
       "set": "PaleFlame",
       "mains": {
         "sands": [
@@ -1287,7 +1287,7 @@
   ],
   "Furina": [
     {
-      "id": "gg-BQAI0BO",
+      "id": "mg-Furina-GoldenTroupe",
       "set": "GoldenTroupe",
       "mains": {
         "sands": [
@@ -1317,7 +1317,7 @@
       }
     },
     {
-      "id": "gg-BQA4H1m",
+      "id": "mg-Furina-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -1350,7 +1350,7 @@
   ],
   "Gaming": [
     {
-      "id": "gg-C8kPzCG",
+      "id": "mg-Gaming-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
       "mains": {
         "sands": [
@@ -1378,7 +1378,7 @@
   ],
   "Ganyu": [
     {
-      "id": "gg-3_BoLpO",
+      "id": "mg-Ganyu-WanderersTroupe",
       "set": "WanderersTroupe",
       "mains": {
         "sands": [
@@ -1473,7 +1473,7 @@
       }
     },
     {
-      "id": "gg-oIhfCG",
+      "id": "mg-Gorou-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -1495,7 +1495,7 @@
       }
     },
     {
-      "id": "gg-oIkK5m",
+      "id": "mg-Gorou-Instructor",
       "set": "Instructor",
       "mains": {
         "sands": [
@@ -1519,7 +1519,7 @@
   ],
   "HuTao": [
     {
-      "id": "gg-4t45KYu",
+      "id": "mg-HuTao-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
       "mains": {
         "sands": [
@@ -1546,7 +1546,7 @@
   ],
   "Iansan": [
     {
-      "id": "gg-EvhRG0G",
+      "id": "mg-Iansan-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "entry": "动能标示攻击力最多提升",
       "mains": {
@@ -1575,7 +1575,7 @@
   ],
   "Ifa": [
     {
-      "id": "gg-FCJP9NW",
+      "id": "mg-Ifa-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "扩散反应伤害",
       "mains": {
@@ -1602,7 +1602,7 @@
   ],
   "Illuga": [
     {
-      "id": "gg-I-SmP7u",
+      "id": "mg-Illuga-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "mains": {
         "sands": [
@@ -1634,7 +1634,7 @@
   ],
   "Ineffa": [
     {
-      "id": "gg-FeFiQU8",
+      "id": "mg-Ineffa-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
       "mains": {
         "sands": [
@@ -1660,7 +1660,7 @@
       }
     },
     {
-      "id": "gg-FeFi2JG",
+      "id": "mg-Ineffa-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "mains": {
         "sands": [
@@ -1689,7 +1689,7 @@
   ],
   "Jahoda": [
     {
-      "id": "gg-GW7ztpG",
+      "id": "mg-Jahoda-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "mains": {
         "sands": [
@@ -1711,7 +1711,7 @@
       }
     },
     {
-      "id": "gg-GW7pz2G",
+      "id": "mg-Jahoda-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -1735,7 +1735,7 @@
   ],
   "Jean": [
     {
-      "id": "gg-3rtnLIG",
+      "id": "mg-Jean-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -1758,7 +1758,7 @@
   ],
   "Kachina": [
     {
-      "id": "gg-DJEwZGG",
+      "id": "mg-Kachina-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "mains": {
         "sands": [
@@ -1783,7 +1783,7 @@
   ],
   "KaedeharaKazuha": [
     {
-      "id": "gg-37JYT3m",
+      "id": "mg-KaedeharaKazuha-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "扩散反应伤害",
       "mains": {
@@ -1810,7 +1810,7 @@
   ],
   "Kaeya": [
     {
-      "id": "gg-1NY-PPe",
+      "id": "mg-Kaeya-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -1834,7 +1834,7 @@
   ],
   "KamisatoAyaka": [
     {
-      "id": "gg-4aRtm0W",
+      "id": "mg-KamisatoAyaka-BlizzardStrayer",
       "set": "BlizzardStrayer",
       "mains": {
         "sands": [
@@ -1859,7 +1859,7 @@
       }
     },
     {
-      "id": "gg-4aRx_0G",
+      "id": "mg-KamisatoAyaka-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -1885,7 +1885,7 @@
   ],
   "KamisatoAyato": [
     {
-      "id": "gg-4R7vMUu",
+      "id": "mg-KamisatoAyato-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
       "entry": "E后瞬水剑三段伤害",
       "mains": {
@@ -1913,7 +1913,7 @@
   ],
   "Kaveh": [
     {
-      "id": "gg-A6LrIxO",
+      "id": "mg-Kaveh-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
       "entry": "Q后绽放伤害",
       "mains": {
@@ -1941,7 +1941,7 @@
   ],
   "Keqing": [
     {
-      "id": "gg-1WswsAu",
+      "id": "mg-Keqing-ThunderingFury",
       "set": "ThunderingFury",
       "mains": {
         "sands": [
@@ -1970,7 +1970,7 @@
   ],
   "Kinich": [
     {
-      "id": "gg-D9wtwku",
+      "id": "mg-Kinich-ObsidianCodex",
       "set": "ObsidianCodex",
       "mains": {
         "sands": [
@@ -1993,7 +1993,7 @@
   ],
   "Kirara": [
     {
-      "id": "gg-AOzwYGm",
+      "id": "mg-Kirara-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "entry": "护盾最大吸收量",
       "mains": {
@@ -2016,7 +2016,7 @@
   ],
   "Klee": [
     {
-      "id": "gg-1pVILju",
+      "id": "mg-Klee-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -2037,7 +2037,7 @@
       }
     },
     {
-      "id": "gg-1pV37uu",
+      "id": "mg-Klee-Instructor",
       "set": "Instructor",
       "mains": {
         "sands": [
@@ -2059,7 +2059,7 @@
       }
     },
     {
-      "id": "gg-1pV04au",
+      "id": "mg-Klee-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -2082,7 +2082,7 @@
   ],
   "KujouSara": [
     {
-      "id": "gg-Vgia9G",
+      "id": "mg-KujouSara-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -2107,7 +2107,7 @@
   ],
   "KukiShinobu": [
     {
-      "id": "gg-7e12q68",
+      "id": "mg-KukiShinobu-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
       "mains": {
         "sands": [
@@ -2138,7 +2138,7 @@
   ],
   "LanYan": [
     {
-      "id": "gg-EKR7NIG",
+      "id": "mg-LanYan-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -2160,7 +2160,7 @@
   ],
   "Lauma": [
     {
-      "id": "gg-FnZeWYG",
+      "id": "mg-Lauma-DeepwoodMemories-support",
       "set": "DeepwoodMemories",
       "role": "support",
       "mains": {
@@ -2189,7 +2189,7 @@
       }
     },
     {
-      "id": "gg-FnZk_am",
+      "id": "mg-Lauma-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
       "mains": {
         "sands": [
@@ -2217,7 +2217,7 @@
       }
     },
     {
-      "id": "gg-FnZeWhe",
+      "id": "mg-Lauma-DeepwoodMemories-damage",
       "set": "DeepwoodMemories",
       "role": "damage",
       "mains": {
@@ -2248,7 +2248,7 @@
   ],
   "Layla": [
     {
-      "id": "gg-959KjX0",
+      "id": "mg-Layla-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -2270,7 +2270,7 @@
   ],
   "Linnea": [
     {
-      "id": "gg-JH4slDO",
+      "id": "mg-Linnea-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
       "mains": {
         "sands": [
@@ -2293,7 +2293,7 @@
       }
     },
     {
-      "id": "gg-JH4bCBy",
+      "id": "mg-Linnea-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -2318,7 +2318,7 @@
   ],
   "Lisa": [
     {
-      "id": "gg-MMfbfe",
+      "id": "mg-Lisa-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -2345,7 +2345,7 @@
   ],
   "Lohen": [
     {
-      "id": "gg-JZiz0Du",
+      "id": "mg-Lohen-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -2371,7 +2371,7 @@
   ],
   "Lynette": [
     {
-      "id": "gg-AYHw3pm",
+      "id": "mg-Lynette-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -2402,7 +2402,7 @@
   ],
   "Lyney": [
     {
-      "id": "gg-Ahc2jbO",
+      "id": "mg-Lyney-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "mains": {
         "sands": [
@@ -2426,7 +2426,7 @@
   ],
   "Mavuika": [
     {
-      "id": "gg-E1p9r7O",
+      "id": "mg-Mavuika-ObsidianCodex",
       "set": "ObsidianCodex",
       "mains": {
         "sands": [
@@ -2451,7 +2451,7 @@
       }
     },
     {
-      "id": "gg-E1p0hBO",
+      "id": "mg-Mavuika-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
       "mains": {
         "sands": [
@@ -2478,7 +2478,7 @@
   ],
   "Mika": [
     {
-      "id": "gg-9pjd00G",
+      "id": "mg-Mika-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -2507,7 +2507,7 @@
   ],
   "Mitya": [
     {
-      "id": "gg-KkDLdxO",
+      "id": "mg-Mitya-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -2533,7 +2533,7 @@
   ],
   "Mona": [
     {
-      "id": "gg-5J0AsGG",
+      "id": "mg-Mona-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -2561,7 +2561,7 @@
       }
     },
     {
-      "id": "gg-5J07QXm",
+      "id": "mg-Mona-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -2591,7 +2591,7 @@
   ],
   "Mualani": [
     {
-      "id": "gg-DSYztEu",
+      "id": "mg-Mualani-ObsidianCodex",
       "set": "ObsidianCodex",
       "mains": {
         "sands": [
@@ -2620,7 +2620,7 @@
   ],
   "Nahida": [
     {
-      "id": "gg-8xrSooG",
+      "id": "mg-Nahida-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "entry": "灭净三业·蔓激化",
       "mains": {
@@ -2649,7 +2649,7 @@
       }
     },
     {
-      "id": "gg-8xrTDPO",
+      "id": "mg-Nahida-GildedDreams",
       "set": "GildedDreams",
       "mains": {
         "sands": [
@@ -2678,7 +2678,7 @@
   ],
   "Navia": [
     {
-      "id": "gg-BioON2u",
+      "id": "mg-Navia-NighttimeWhispersInTheEchoingWoods",
       "set": "NighttimeWhispersInTheEchoingWoods",
       "mains": {
         "sands": [
@@ -2705,7 +2705,7 @@
   ],
   "Nefer": [
     {
-      "id": "gg-GDVtVEO",
+      "id": "mg-Nefer-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
       "mains": {
         "sands": [
@@ -2729,7 +2729,7 @@
   ],
   "Neuvillette": [
     {
-      "id": "gg-BGsEcbO",
+      "id": "mg-Neuvillette-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "mains": {
         "sands": [
@@ -2753,7 +2753,7 @@
   ],
   "Nicole": [
     {
-      "id": "gg-JQOwU2m",
+      "id": "mg-Nicole-CelestialGift",
       "set": "CelestialGift",
       "mains": {
         "sands": [
@@ -2811,7 +2811,7 @@
       }
     },
     {
-      "id": "gg-8VvBtLm",
+      "id": "mg-Nilou-Instructor",
       "set": "Instructor",
       "mains": {
         "sands": [
@@ -2834,7 +2834,7 @@
   ],
   "Ningguang": [
     {
-      "id": "gg-1EF2GAO",
+      "id": "mg-Ningguang-NighttimeWhispersInTheEchoingWoods",
       "set": "NighttimeWhispersInTheEchoingWoods",
       "mains": {
         "sands": [
@@ -2858,7 +2858,7 @@
       }
     },
     {
-      "id": "gg-1EF1VLO",
+      "id": "mg-Ningguang-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "mains": {
         "sands": [
@@ -2884,7 +2884,7 @@
   ],
   "Noelle": [
     {
-      "id": "gg-5kyGh0O",
+      "id": "mg-Noelle-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -2908,7 +2908,7 @@
       }
     },
     {
-      "id": "gg-5kyTf5O",
+      "id": "mg-Noelle-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "mains": {
         "sands": [
@@ -2934,7 +2934,7 @@
   ],
   "Odette": [
     {
-      "id": "gg-J_f7VZO",
+      "id": "mg-Odette-HeartOfTheFurnace-damage",
       "set": "HeartOfTheFurnace",
       "role": "damage",
       "mains": {
@@ -2961,7 +2961,7 @@
       }
     },
     {
-      "id": "gg-J_f7Vfe",
+      "id": "mg-Odette-HeartOfTheFurnace-recharge",
       "set": "HeartOfTheFurnace",
       "role": "recharge",
       "mains": {
@@ -2990,7 +2990,7 @@
   ],
   "Ororon": [
     {
-      "id": "gg-DlB3U0G",
+      "id": "mg-Ororon-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "mains": {
         "sands": [
@@ -3022,7 +3022,7 @@
   ],
   "Prune": [
     {
-      "id": "gg-Jj0rLZm",
+      "id": "mg-Prune-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "weights",
       "mains": {
@@ -3049,7 +3049,7 @@
       }
     },
     {
-      "id": "gg-Jj10PaG",
+      "id": "mg-Prune-CelestialGift",
       "set": "CelestialGift",
       "entry": "weights",
       "mains": {
@@ -3078,7 +3078,7 @@
   ],
   "Qiqi": [
     {
-      "id": "gg-D2bUv0",
+      "id": "mg-Qiqi-OceanHuedClam",
       "set": "OceanHuedClam",
       "mains": {
         "sands": [
@@ -3100,7 +3100,7 @@
       }
     },
     {
-      "id": "gg-D2VOmG",
+      "id": "mg-Qiqi-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -3121,7 +3121,7 @@
   ],
   "RaidenShogun": [
     {
-      "id": "gg-72moNbu",
+      "id": "mg-RaidenShogun-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -3150,7 +3150,7 @@
   ],
   "Razor": [
     {
-      "id": "gg-6vSwOTu",
+      "id": "mg-Razor-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -3177,7 +3177,7 @@
   ],
   "Rosaria": [
     {
-      "id": "gg-4jl-zGG",
+      "id": "mg-Rosaria-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -3203,7 +3203,7 @@
   ],
   "Sandrone": [
     {
-      "id": "gg-JsL3jYu",
+      "id": "mg-Sandrone-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -3232,7 +3232,7 @@
   ],
   "SangonomiyaKokomi": [
     {
-      "id": "gg-3ZFZmWG",
+      "id": "mg-SangonomiyaKokomi-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -3252,7 +3252,7 @@
       }
     },
     {
-      "id": "gg-3ZFlYfu",
+      "id": "mg-SangonomiyaKokomi-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
       "entry": "weights",
       "mains": {
@@ -3298,7 +3298,7 @@
   ],
   "Sayu": [
     {
-      "id": "gg-2z_VVoG",
+      "id": "mg-Sayu-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -3323,7 +3323,7 @@
   ],
   "Sethos": [
     {
-      "id": "gg-CtIdh3O",
+      "id": "mg-Sethos-WanderersTroupe",
       "set": "WanderersTroupe",
       "mains": {
         "sands": [
@@ -3350,7 +3350,7 @@
   ],
   "Shenhe": [
     {
-      "id": "gg-48Vp4GG",
+      "id": "mg-Shenhe-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -3371,7 +3371,7 @@
   ],
   "ShikanoinHeizou": [
     {
-      "id": "gg-7nL1YdW",
+      "id": "mg-ShikanoinHeizou-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -3396,7 +3396,7 @@
   ],
   "Sigewinne": [
     {
-      "id": "gg-Cj-jX_G",
+      "id": "mg-Sigewinne-SongOfDaysPast",
       "set": "SongOfDaysPast",
       "mains": {
         "sands": [
@@ -3419,7 +3419,7 @@
   ],
   "Skirk": [
     {
-      "id": "gg-FLdbHJu",
+      "id": "mg-Skirk-FinaleOfTheDeepGalleries",
       "set": "FinaleOfTheDeepGalleries",
       "mains": {
         "sands": [
@@ -3443,7 +3443,7 @@
   ],
   "Sucrose": [
     {
-      "id": "gg-4HpwHW0",
+      "id": "mg-Sucrose-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "扩散反应伤害",
       "mains": {
@@ -3469,7 +3469,7 @@
   ],
   "Tartaglia": [
     {
-      "id": "gg-61aYqmO",
+      "id": "mg-Tartaglia-NymphsDream",
       "set": "NymphsDream",
       "mains": {
         "sands": [
@@ -3493,7 +3493,7 @@
       }
     },
     {
-      "id": "gg-61aPjcW",
+      "id": "mg-Tartaglia-NoblesseOblige",
       "set": "NoblesseOblige",
       "mains": {
         "sands": [
@@ -3518,7 +3518,7 @@
   ],
   "Thoma": [
     {
-      "id": "gg-2OlNo7e",
+      "id": "mg-Thoma-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
       "entry": "weights",
       "mains": {
@@ -3547,7 +3547,7 @@
   ],
   "Tighnari": [
     {
-      "id": "gg-7wf2cZO",
+      "id": "mg-Tighnari-WanderersTroupe",
       "set": "WanderersTroupe",
       "mains": {
         "sands": [
@@ -3572,7 +3572,7 @@
   ],
   "TravelerCryo": [
     {
-      "id": "gg-KIHCeIu",
+      "id": "mg-TravelerCryo-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -3598,7 +3598,7 @@
   ],
   "TravelerDendro": [
     {
-      "id": "gg-8MbGvoG",
+      "id": "mg-TravelerDendro-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "mains": {
         "sands": [
@@ -3622,7 +3622,7 @@
   ],
   "TravelerPyro": [
     {
-      "id": "gg-ETlILGG",
+      "id": "mg-TravelerPyro-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "mains": {
         "sands": [
@@ -3645,7 +3645,7 @@
   ],
   "Valeriy": [
     {
-      "id": "gg-KtXPLoG",
+      "id": "mg-Valeriy-HeartOfTheFurnace",
       "set": "HeartOfTheFurnace",
       "mains": {
         "sands": [
@@ -3672,7 +3672,7 @@
   ],
   "Varesa": [
     {
-      "id": "gg-EmNO_vO",
+      "id": "mg-Varesa-LongNightsOath",
       "set": "LongNightsOath",
       "mains": {
         "sands": [
@@ -3698,7 +3698,7 @@
   ],
   "Varka": [
     {
-      "id": "gg-J7mq5Tu",
+      "id": "mg-Varka-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -3722,7 +3722,7 @@
   ],
   "Venti": [
     {
-      "id": "gg-3Gdm4Du",
+      "id": "mg-Venti-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
       "mains": {
         "sands": [
@@ -3746,7 +3746,7 @@
       }
     },
     {
-      "id": "gg-3GdbRJm",
+      "id": "mg-Venti-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "entry": "扩散反应伤害",
       "mains": {
@@ -3774,7 +3774,7 @@
   ],
   "Vesna": [
     {
-      "id": "gg-KRbF-zO",
+      "id": "mg-Vesna-ScarletProof",
       "set": "ScarletProof",
       "mains": {
         "sands": [
@@ -3802,7 +3802,7 @@
   ],
   "Vodyanitsa": [
     {
-      "id": "gg-Kau_ZmG",
+      "id": "mg-Vodyanitsa-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -3822,7 +3822,7 @@
   ],
   "Wanderer": [
     {
-      "id": "gg-9Nncq5u",
+      "id": "mg-Wanderer-DesertPavilionChronicle",
       "set": "DesertPavilionChronicle",
       "mains": {
         "sands": [
@@ -3845,7 +3845,7 @@
       }
     },
     {
-      "id": "gg-9NnUR8G",
+      "id": "mg-Wanderer-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
       "mains": {
         "sands": [
@@ -3870,7 +3870,7 @@
   ],
   "Wriothesley": [
     {
-      "id": "gg-B7YBeLO",
+      "id": "mg-Wriothesley-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "entry": "一轮普攻5A接重击",
       "mains": {
@@ -3896,7 +3896,7 @@
       }
     },
     {
-      "id": "gg-B7YHMYu",
+      "id": "mg-Wriothesley-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -3924,7 +3924,7 @@
   ],
   "Xiangling": [
     {
-      "id": "gg-7C4rJPe",
+      "id": "mg-Xiangling-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -3974,7 +3974,7 @@
       }
     },
     {
-      "id": "gg-B_QWXIm",
+      "id": "mg-Xianyun-LongNightsOath",
       "set": "LongNightsOath",
       "entry": "E三段跳冲击波伤害",
       "mains": {
@@ -4002,7 +4002,7 @@
   ],
   "Xiao": [
     {
-      "id": "gg-7LOww6u",
+      "id": "mg-Xiao-VermillionHereafter",
       "set": "VermillionHereafter",
       "mains": {
         "sands": [
@@ -4026,7 +4026,7 @@
       }
     },
     {
-      "id": "gg-7LO-LrO",
+      "id": "mg-Xiao-MarechausseeHunter",
       "set": "MarechausseeHunter",
       "mains": {
         "sands": [
@@ -4052,7 +4052,7 @@
   ],
   "Xilonen": [
     {
-      "id": "gg-Dbt0Wkm",
+      "id": "mg-Xilonen-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
       "mains": {
         "sands": [
@@ -4074,7 +4074,7 @@
       }
     },
     {
-      "id": "gg-Dbspw5m",
+      "id": "mg-Xilonen-Instructor",
       "set": "Instructor",
       "mains": {
         "sands": [
@@ -4096,7 +4096,7 @@
   ],
   "Xingqiu": [
     {
-      "id": "gg-5beKcfe",
+      "id": "mg-Xingqiu-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "mains": {
         "sands": [
@@ -4124,7 +4124,7 @@
   ],
   "YaeMiko": [
     {
-      "id": "gg-14w-xy8",
+      "id": "mg-YaeMiko-GoldenTroupe",
       "set": "GoldenTroupe",
       "entry": "叄阶杀生樱伤害",
       "mains": {
@@ -4152,7 +4152,7 @@
       }
     },
     {
-      "id": "gg-14x4IEO",
+      "id": "mg-YaeMiko-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
       "mains": {
         "sands": [
@@ -4180,7 +4180,7 @@
       }
     },
     {
-      "id": "gg-14x533O",
+      "id": "mg-YaeMiko-HeartOfTheFurnace",
       "set": "HeartOfTheFurnace",
       "mains": {
         "sands": [
@@ -4210,7 +4210,7 @@
   ],
   "Yanfei": [
     {
-      "id": "gg-3Pxdc2u",
+      "id": "mg-Yanfei-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
       "mains": {
         "sands": [
@@ -4240,7 +4240,7 @@
   ],
   "Yaoyao": [
     {
-      "id": "gg-9X5eiHW",
+      "id": "mg-Yaoyao-DeepwoodMemories",
       "set": "DeepwoodMemories",
       "mains": {
         "sands": [
@@ -4262,7 +4262,7 @@
   ],
   "Yelan": [
     {
-      "id": "gg-7UixGOu",
+      "id": "mg-Yelan-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
       "entry": "Q协同单段伤害",
       "mains": {
@@ -4295,7 +4295,7 @@
   ],
   "Yoimiya": [
     {
-      "id": "gg-2FRJFnO",
+      "id": "mg-Yoimiya-ShimenawasReminiscence",
       "set": "ShimenawasReminiscence",
       "mains": {
         "sands": [
@@ -4319,7 +4319,7 @@
       }
     },
     {
-      "id": "gg-2FRCmku",
+      "id": "mg-Yoimiya-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
       "mains": {
         "sands": [
@@ -4345,7 +4345,7 @@
   ],
   "YumemizukiMizuki": [
     {
-      "id": "gg-Ed3P4zO",
+      "id": "mg-YumemizukiMizuki-ScarletProof",
       "set": "ScarletProof",
       "mains": {
         "sands": [
@@ -4369,7 +4369,7 @@
       }
     },
     {
-      "id": "gg-Ed3DGNW",
+      "id": "mg-YumemizukiMizuki-ViridescentVenerer",
       "set": "ViridescentVenerer",
       "mains": {
         "sands": [
@@ -4393,7 +4393,7 @@
   ],
   "YunJin": [
     {
-      "id": "gg-e-egyG",
+      "id": "mg-YunJin-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
       "mains": {
         "sands": [
@@ -4413,7 +4413,7 @@
       }
     },
     {
-      "id": "gg-e-gb0m",
+      "id": "mg-YunJin-ArchaicPetra",
       "set": "ArchaicPetra",
       "mains": {
         "sands": [
@@ -4435,7 +4435,7 @@
   ],
   "Zhongli": [
     {
-      "id": "gg-6cqYBmG",
+      "id": "mg-Zhongli-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
       "mains": {
         "sands": [
@@ -4455,7 +4455,7 @@
   ],
   "Zibai": [
     {
-      "id": "gg-Ir8i_kO",
+      "id": "mg-Zibai-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
       "mains": {
         "sands": [

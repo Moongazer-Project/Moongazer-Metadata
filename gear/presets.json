@@ -3,7 +3,11 @@
     {
       "id": "mg-Aino-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
-      "entry": "满辉绽放伤害",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -21,13 +25,19 @@
       "erFloor": 140,
       "weights": {
         "cpct": 50,
-        "mastery": 100
+        "mastery": 100,
+        "recharge": 75,
+        "cdmg": 30
       }
     },
     {
       "id": "mg-Aino-Instructor",
       "set": "Instructor",
-      "entry": "满辉绽放伤害",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -45,7 +55,9 @@
       "erFloor": 140,
       "weights": {
         "cpct": 50,
-        "mastery": 100
+        "mastery": 100,
+        "recharge": 75,
+        "cdmg": 30
       }
     }
   ],
@@ -53,6 +65,10 @@
     {
       "id": "mg-Albedo-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_"
@@ -76,6 +92,10 @@
     {
       "id": "mg-Albedo-GoldenTroupe",
       "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_"
@@ -95,12 +115,45 @@
         "cpct": 100,
         "def": 100
       }
+    },
+    {
+      "id": "mg-Albedo-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "def_"
+        ],
+        "goblet": [
+          "geo_dmg_",
+          "def_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "def_"
+        ]
+      },
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "def": 100,
+        "dmg": 100
+      }
     }
   ],
   "Alhaitham": [
     {
       "id": "mg-Alhaitham-GildedDreams",
       "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -126,11 +179,16 @@
   ],
   "Alyosha": [
     {
-      "id": "mg-Alyosha-NoblesseOblige",
-      "set": "NoblesseOblige",
+      "id": "mg-Alyosha-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "atk_"
@@ -138,8 +196,7 @@
         "circlet": [
           "atk_",
           "heal_",
-          "critRate_",
-          "critDMG_"
+          "critRate_"
         ]
       },
       "erFloor": 200,
@@ -151,7 +208,44 @@
       ],
       "weights": {
         "atk": 100,
-        "cpct": 90
+        "cpct": 90,
+        "recharge": 100,
+        "heal": 100
+      }
+    },
+    {
+      "id": "mg-Alyosha-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_",
+          "heal_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 200,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "cpct": 90,
+        "recharge": 100,
+        "heal": 100
       }
     }
   ],
@@ -159,10 +253,15 @@
     {
       "id": "mg-Amber-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "pyro_dmg_"
@@ -172,16 +271,24 @@
           "critRate_"
         ]
       },
-      "erFloor": 130,
+      "erFloor": 145,
       "weights": {
-        "atk": 75
+        "recharge": 100,
+        "cpct": 100,
+        "cdmg": 75,
+        "atk": 50,
+        "dmg": 100
       }
     }
   ],
   "Anastasya": [
     {
-      "id": "mg-Anastasya-DisenchantmentInDeepShadow",
-      "set": "DisenchantmentInDeepShadow",
+      "id": "mg-Anastasya-EpochalAdvent",
+      "set": "EpochalAdvent",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -197,11 +304,76 @@
           "critRate_"
         ]
       },
+      "erFloor": 120,
       "weights": {
         "atk": 100,
         "cdmg": 100,
         "cpct": 100,
-        "mastery": 50
+        "mastery": 75,
+        "recharge": 45
+      }
+    },
+    {
+      "id": "mg-Anastasya-DisenchantmentInDeepShadow",
+      "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "recharge": 45
+      }
+    },
+    {
+      "id": "mg-Anastasya-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q后点E苍星圣冕星超导总伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 140,
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "recharge": 45
       }
     }
   ],
@@ -209,13 +381,18 @@
     {
       "id": "mg-AratakiItto-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "def_",
           "enerRech_"
         ],
         "goblet": [
-          "geo_dmg_"
+          "geo_dmg_",
+          "def_"
         ],
         "circlet": [
           "critRate_",
@@ -223,6 +400,12 @@
           "def_"
         ]
       },
+      "erFloor": 125,
+      "erFloorAt": [
+        {
+          "constellation": 2
+        }
+      ],
       "weights": {
         "cdmg": 100,
         "cpct": 100,
@@ -234,6 +417,38 @@
     {
       "id": "mg-Arlecchino-FragmentOfHarmonicWhimsy",
       "set": "FragmentOfHarmonicWhimsy",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "pyro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 50
+      }
+    },
+    {
+      "id": "mg-Arlecchino-GladiatorsFinale",
+      "set": "GladiatorsFinale",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -260,6 +475,10 @@
     {
       "id": "mg-Baizhu-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -275,13 +494,69 @@
       "erFloor": 180,
       "weights": {
         "hp": 100
-      }
+      },
+      "entry": "Q每跳护盾吸收量"
+    },
+    {
+      "id": "mg-Baizhu-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "hp": 100
+      },
+      "entry": "Q每跳护盾吸收量"
+    },
+    {
+      "id": "mg-Baizhu-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "hp": 100
+      },
+      "entry": "Q每跳护盾吸收量"
     }
   ],
   "Barbara": [
     {
       "id": "mg-Barbara-SongOfDaysPast",
       "set": "SongOfDaysPast",
+      "tags": [
+        "support",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -298,12 +573,69 @@
       "weights": {
         "hp": 100
       }
+    },
+    {
+      "id": "mg-Barbara-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_"
+        ]
+      },
+      "weights": {
+        "hp": 100,
+        "heal": 100
+      }
+    },
+    {
+      "id": "mg-Barbara-FlowerOfParadiseLost",
+      "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
+      "weights": {
+        "mastery": 100,
+        "hp": 50,
+        "heal": 50
+      }
     }
   ],
   "Beidou": [
     {
       "id": "mg-Beidou-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q每跳伤害",
       "mains": {
         "sands": [
           "enerRech_",
@@ -318,11 +650,40 @@
           "critRate_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 150,
       "weights": {
         "atk": 75,
         "cdmg": 100,
         "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Beidou-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 150,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "dmg": 100
       }
     }
   ],
@@ -330,20 +691,82 @@
     {
       "id": "mg-Bennett-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "hp_"
         ],
         "goblet": [
           "hp_"
         ],
         "circlet": [
-          "heal_"
+          "heal_",
+          "hp_"
         ]
       },
       "erFloor": 200,
       "weights": {
         "hp": 100
+      }
+    },
+    {
+      "id": "mg-Bennett-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_"
+        ]
+      },
+      "erFloor": 200,
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Bennett-CrimsonWitchOfFlames",
+      "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "pyro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 50,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 40,
+        "dmg": 100
       }
     }
   ],
@@ -351,6 +774,36 @@
     {
       "id": "mg-Candace-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "Q提升普攻伤害",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 170,
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Candace-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "Q提升普攻伤害",
       "mains": {
         "sands": [
           "enerRech_",
@@ -373,13 +826,17 @@
     {
       "id": "mg-Chasca-ObsidianCodex",
       "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "E焕光追影弹伤害",
       "mains": {
         "sands": [
           "atk_"
         ],
         "goblet": [
           "atk_",
-          "anemo_dmg_",
           "pyro_dmg_",
           "hydro_dmg_",
           "cryo_dmg_",
@@ -399,14 +856,17 @@
     {
       "id": "mg-Chasca-ViridescentVenerer",
       "set": "ViridescentVenerer",
-      "entry": "E追影弹伤害",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "E焕光追影弹伤害",
       "mains": {
         "sands": [
           "atk_"
         ],
         "goblet": [
           "atk_",
-          "anemo_dmg_",
           "pyro_dmg_",
           "hydro_dmg_",
           "cryo_dmg_",
@@ -420,7 +880,8 @@
       "weights": {
         "atk": 90,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 30
       }
     }
   ],
@@ -428,6 +889,10 @@
     {
       "id": "mg-Chevreuse-SongOfDaysPast",
       "set": "SongOfDaysPast",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -440,7 +905,6 @@
           "hp_"
         ]
       },
-      "erFloor": 150,
       "weights": {
         "hp": 100
       }
@@ -448,6 +912,10 @@
     {
       "id": "mg-Chevreuse-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -460,7 +928,7 @@
           "hp_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 160,
       "weights": {
         "hp": 100
       }
@@ -470,6 +938,10 @@
     {
       "id": "mg-Chiori-GoldenTroupe",
       "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_"
@@ -480,8 +952,7 @@
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "def_"
+          "critDMG_"
         ]
       },
       "weights": {
@@ -493,6 +964,10 @@
     {
       "id": "mg-Chiori-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_"
@@ -503,8 +978,7 @@
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "def_"
+          "critDMG_"
         ]
       },
       "weights": {
@@ -518,6 +992,10 @@
     {
       "id": "mg-Chongyun-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -536,8 +1014,41 @@
       "erFloor": 115,
       "weights": {
         "atk": 75,
-        "cpct": 100
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 50
       }
+    },
+    {
+      "id": "mg-Chongyun-FinaleOfTheDeepGalleries",
+      "set": "FinaleOfTheDeepGalleries",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 50
+      },
+      "erFloor": 115
     }
   ],
   "Citlali": [
@@ -545,6 +1056,10 @@
       "id": "mg-Citlali-ScrollOfTheHeroOfCinderCity-support",
       "set": "ScrollOfTheHeroOfCinderCity",
       "role": "support",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -559,6 +1074,15 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        },
+        {
+          "constellation": 6
+        }
+      ],
       "weights": {
         "cdmg": 50,
         "cpct": 50,
@@ -568,6 +1092,10 @@
     {
       "id": "mg-Citlali-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -582,6 +1110,15 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        },
+        {
+          "constellation": 6
+        }
+      ],
       "weights": {
         "cdmg": 50,
         "cpct": 50,
@@ -592,29 +1129,39 @@
       "id": "mg-Citlali-ScrollOfTheHeroOfCinderCity-damage",
       "set": "ScrollOfTheHeroOfCinderCity",
       "role": "damage",
-      "entry": "Q释放融化伤害",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "eleMas",
-          "enerRech_",
-          "atk_"
+          "enerRech_"
         ],
         "goblet": [
-          "eleMas",
-          "atk_"
+          "cryo_dmg_"
         ],
         "circlet": [
-          "eleMas",
           "critRate_",
-          "critDMG_",
-          "atk_"
+          "critDMG_"
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        },
+        {
+          "constellation": 6
+        }
+      ],
       "weights": {
-        "cdmg": 75,
-        "cpct": 75,
-        "mastery": 100
+        "cdmg": 90,
+        "cpct": 90,
+        "mastery": 100,
+        "dmg": 100
       }
     }
   ],
@@ -622,10 +1169,69 @@
     {
       "id": "mg-Clorinde-FragmentOfHarmonicWhimsy",
       "set": "FragmentOfHarmonicWhimsy",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
-          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_",
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Clorinde-EchoesOfAnOffering",
+      "set": "EchoesOfAnOffering",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_",
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Clorinde-GladiatorsFinale",
+      "set": "GladiatorsFinale",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
           "enerRech_"
         ],
         "goblet": [
@@ -649,6 +1255,11 @@
     {
       "id": "mg-Collei-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -663,11 +1274,46 @@
           "critDMG_"
         ]
       },
-      "erFloor": 120,
+      "erFloor": 160,
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 50,
+        "recharge": 75,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Collei-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "dendro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "dmg": 100,
+        "recharge": 75
       }
     }
   ],
@@ -675,6 +1321,10 @@
     {
       "id": "mg-Columbina-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -690,6 +1340,11 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
       "weights": {
         "cdmg": 90,
         "cpct": 90,
@@ -699,6 +1354,10 @@
     {
       "id": "mg-Columbina-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -714,10 +1373,43 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
       "weights": {
         "cdmg": 100,
         "cpct": 100,
         "hp": 100
+      }
+    },
+    {
+      "id": "mg-Columbina-NightOfTheSkysUnveiling",
+      "set": "NightOfTheSkysUnveiling",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "满buff 特殊重击「月露涤荡」三段总伤害",
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "hp_"
+        ]
+      },
+      "weights": {
+        "hp": 100,
+        "cpct": 90,
+        "cdmg": 100
       }
     }
   ],
@@ -725,6 +1417,10 @@
     {
       "id": "mg-Cyno-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -733,13 +1429,11 @@
         ],
         "goblet": [
           "atk_",
-          "eleMas",
-          "electro_dmg_"
+          "eleMas"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "erFloor": 130,
@@ -753,6 +1447,10 @@
     {
       "id": "mg-Cyno-GildedDreams",
       "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "Q状态·一轮普攻5A+QTE超激化总伤害",
       "mains": {
         "sands": [
@@ -778,12 +1476,49 @@
         "cpct": 100,
         "mastery": 75
       }
+    },
+    {
+      "id": "mg-Cyno-ThunderingFury",
+      "set": "ThunderingFury",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q状态·一轮普攻5A+QTE超激化总伤害",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_",
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_",
+          "eleMas"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      }
     }
   ],
   "Dahlia": [
     {
       "id": "mg-Dahlia-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -796,7 +1531,13 @@
           "hp_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 170,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 140
+        }
+      ],
       "weights": {
         "hp": 100
       }
@@ -806,6 +1547,11 @@
     {
       "id": "mg-Danica-HeartOfTheFurnace",
       "set": "HeartOfTheFurnace",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -818,16 +1564,60 @@
           "atk_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 130
+        }
+      ],
       "weights": {
         "atk": 100,
-        "cdmg": 50,
-        "cpct": 50
+        "cpct": 50,
+        "recharge": 100
+      }
+    },
+    {
+      "id": "mg-Danica-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 130
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "cpct": 50,
+        "recharge": 100
       }
     },
     {
       "id": "mg-Danica-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -841,12 +1631,19 @@
           "critRate_"
         ]
       },
-      "erFloor": 115,
+      "erFloor": 145,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 110
+        }
+      ],
       "weights": {
         "atk": 100,
         "cdmg": 100,
         "cpct": 100,
-        "mastery": 50
+        "mastery": 50,
+        "recharge": 50
       }
     }
   ],
@@ -854,6 +1651,34 @@
     {
       "id": "mg-Dehya-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Dehya-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -874,6 +1699,11 @@
     {
       "id": "mg-Dehya-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -882,25 +1712,37 @@
           "eleMas"
         ],
         "goblet": [
-          "pyro_dmg_",
-          "eleMas"
+          "pyro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
-      "erFloor": 145,
+      "erFloor": 160,
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
-      }
+        "cpct": 100,
+        "mastery": 75,
+        "hp": 50,
+        "recharge": 75
+      },
+      "entry": "Q炽鬃拳蒸发伤害",
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        }
+      ]
     },
     {
       "id": "mg-Dehya-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -914,9 +1756,8 @@
         ]
       },
       "weights": {
-        "cdmg": 100,
-        "cpct": 100,
-        "mastery": 100
+        "mastery": 100,
+        "hp": 30
       }
     }
   ],
@@ -924,6 +1765,10 @@
     {
       "id": "mg-Diluc-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -944,15 +1789,113 @@
         "cpct": 100,
         "mastery": 75
       }
+    },
+    {
+      "id": "mg-Diluc-LongNightsOath",
+      "set": "LongNightsOath",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_"
+        ],
+        "goblet": [
+          "pyro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 50,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "dmg": 100
+      }
     }
   ],
   "Diona": [
     {
       "id": "mg-Diona-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Diona-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "hp": 100
+      }
+    }
+  ],
+  "Dori": [
+    {
+      "id": "mg-Dori-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
         ],
         "goblet": [
           "hp_"
@@ -966,15 +1909,18 @@
       "weights": {
         "hp": 100
       }
-    }
-  ],
-  "Dori": [
+    },
     {
-      "id": "mg-Dori-NoblesseOblige",
-      "set": "NoblesseOblige",
+      "id": "mg-Dori-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "hp_"
         ],
         "goblet": [
           "hp_"
@@ -992,8 +1938,13 @@
   ],
   "Durin": [
     {
-      "id": "mg-Durin-NoblesseOblige",
-      "set": "NoblesseOblige",
+      "id": "mg-Durin-CelestialGift",
+      "set": "CelestialGift",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -1020,12 +1971,57 @@
       "weights": {
         "atk": 100,
         "cdmg": 90,
-        "cpct": 90
+        "cpct": 90,
+        "dmg": 100,
+        "mastery": 40
+      }
+    },
+    {
+      "id": "mg-Durin-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_",
+          "pyro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "atk_",
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 125,
+      "erFloorAt": [
+        {
+          "constellation": 5
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "cdmg": 90,
+        "cpct": 90,
+        "dmg": 100,
+        "mastery": 40
       }
     },
     {
       "id": "mg-Durin-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1060,6 +2056,10 @@
     {
       "id": "mg-Emilie-UnfinishedReverie",
       "set": "UnfinishedReverie",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_"
@@ -1082,6 +2082,10 @@
     {
       "id": "mg-Emilie-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_"
@@ -1104,8 +2108,48 @@
   ],
   "Escoffier": [
     {
+      "id": "mg-Escoffier-GoldenTroupe",
+      "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "atk_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
       "id": "mg-Escoffier-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -1122,10 +2166,54 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        }
+      ],
       "weights": {
         "atk": 100,
         "cdmg": 50,
-        "cpct": 75
+        "cpct": 75,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Escoffier-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_",
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "atk_",
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "cdmg": 50,
+        "cpct": 75,
+        "dmg": 100
       }
     }
   ],
@@ -1133,6 +2221,10 @@
     {
       "id": "mg-Eula-PaleFlame",
       "set": "PaleFlame",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1146,7 +2238,7 @@
           "critRate_"
         ]
       },
-      "erFloor": 145,
+      "erFloor": 130,
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -1156,8 +2248,50 @@
   ],
   "Faruzan": [
     {
+      "id": "mg-Faruzan-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 210,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 180
+        }
+      ],
+      "weights": {
+        "recharge": 100,
+        "cpct": 90,
+        "cdmg": 90,
+        "atk": 55,
+        "dmg": 75
+      }
+    },
+    {
       "id": "mg-Faruzan-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -1175,7 +2309,83 @@
       "weights": {
         "atk": 55,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "recharge": 100,
+        "dmg": 75
+      }
+    },
+    {
+      "id": "mg-Faruzan-ViridescentVenerer",
+      "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 210,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 180
+        }
+      ],
+      "weights": {
+        "recharge": 100,
+        "cpct": 90,
+        "cdmg": 90,
+        "atk": 55,
+        "dmg": 75
+      }
+    },
+    {
+      "id": "mg-Faruzan-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 210,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 180
+        }
+      ],
+      "weights": {
+        "recharge": 100,
+        "cpct": 90,
+        "cdmg": 90,
+        "atk": 55,
+        "dmg": 75
       }
     }
   ],
@@ -1183,6 +2393,11 @@
     {
       "id": "mg-Fischl-GoldenTroupe",
       "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "奥兹攻击伤害",
       "mains": {
         "sands": [
           "atk_",
@@ -1208,6 +2423,11 @@
     {
       "id": "mg-Fischl-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "奥兹攻击伤害",
       "mains": {
         "sands": [
           "atk_",
@@ -1229,12 +2449,80 @@
         "cpct": 100,
         "mastery": 75
       }
+    },
+    {
+      "id": "mg-Fischl-CelestialGift",
+      "set": "CelestialGift",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 35,
+        "recharge": 50,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Fischl-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 35,
+        "recharge": 50,
+        "dmg": 100
+      }
     }
   ],
   "Flins": [
     {
       "id": "mg-Flins-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q雷霆交响额外伤害",
       "mains": {
         "sands": [
           "atk_",
@@ -1250,7 +2538,13 @@
           "critRate_"
         ]
       },
-      "erFloor": 145,
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 130
+        }
+      ],
       "weights": {
         "atk": 100,
         "cdmg": 100,
@@ -1263,14 +2557,19 @@
     {
       "id": "mg-Freminet-PaleFlame",
       "set": "PaleFlame",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "4阶E伤害",
       "mains": {
         "sands": [
-          "atk_"
+          "atk_",
+          "enerRech_"
         ],
         "goblet": [
           "atk_",
-          "physical_dmg_",
-          "cryo_dmg_"
+          "physical_dmg_"
         ],
         "circlet": [
           "critDMG_",
@@ -1282,13 +2581,91 @@
         "atk": 75,
         "cdmg": 100,
         "cpct": 100
-      }
+      },
+      "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 2,
+          "erFloor": 110
+        }
+      ]
+    },
+    {
+      "id": "mg-Freminet-BlizzardStrayer",
+      "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      },
+      "erFloor": 110,
+      "erFloorAt": [
+        {
+          "constellation": 2
+        }
+      ]
+    },
+    {
+      "id": "mg-Freminet-GoldenTroupe",
+      "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_",
+          "atk_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      },
+      "erFloor": 110,
+      "erFloorAt": [
+        {
+          "constellation": 2
+        }
+      ]
     }
   ],
   "Furina": [
     {
       "id": "mg-Furina-GoldenTroupe",
       "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -1303,7 +2680,7 @@
           "critDMG_"
         ]
       },
-      "erFloor": 135,
+      "erFloor": 150,
       "erFloorAt": [
         {
           "constellation": 4,
@@ -1319,6 +2696,11 @@
     {
       "id": "mg-Furina-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -1342,8 +2724,9 @@
         }
       ],
       "weights": {
-        "cdmg": 50,
-        "cpct": 50,
+        "cdmg": 100,
+        "cpct": 100,
+        "dmg": 70,
         "hp": 75
       }
     }
@@ -1352,6 +2735,10 @@
     {
       "id": "mg-Gaming-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -1367,7 +2754,49 @@
           "critRate_"
         ]
       },
-      "erFloor": 110,
+      "erFloor": 140,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 110
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-Gaming-LongNightsOath",
+      "set": "LongNightsOath",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 140,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 110
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -1380,11 +2809,14 @@
     {
       "id": "mg-Ganyu-WanderersTroupe",
       "set": "WanderersTroupe",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
-          "eleMas",
-          "enerRech_"
+          "eleMas"
         ],
         "goblet": [
           "cryo_dmg_"
@@ -1397,12 +2829,18 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 75,
+        "dmg": 100
       }
     },
     {
       "id": "mg-Ganyu-BlizzardStrayer",
       "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "霜华矢两段总伤害",
       "mains": {
         "sands": [
@@ -1419,7 +2857,8 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "dmg": 100
       }
     }
   ],
@@ -1427,6 +2866,10 @@
     {
       "id": "mg-Gorou-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -1441,16 +2884,21 @@
           "heal_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 220,
       "weights": {
         "cpct": 50,
         "def": 75,
-        "recharge": 100
+        "recharge": 100,
+        "heal": 50
       }
     },
     {
       "id": "mg-Gorou-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -1465,38 +2913,22 @@
           "heal_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 220,
       "weights": {
         "cpct": 50,
         "def": 75,
-        "recharge": 100
-      }
-    },
-    {
-      "id": "mg-Gorou-HuskOfOpulentDreams",
-      "set": "HuskOfOpulentDreams",
-      "mains": {
-        "sands": [
-          "enerRech_"
-        ],
-        "goblet": [
-          "def_"
-        ],
-        "circlet": [
-          "critRate_",
-          "critDMG_",
-          "heal_"
-        ]
-      },
-      "erFloor": 180,
-      "weights": {
-        "cpct": 75,
-        "def": 100
+        "recharge": 100,
+        "heal": 50
       }
     },
     {
       "id": "mg-Gorou-Instructor",
       "set": "Instructor",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_"
@@ -1505,15 +2937,46 @@
           "def_"
         ],
         "circlet": [
+          "def_",
           "critRate_",
-          "critDMG_",
           "heal_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 220,
       "weights": {
-        "cpct": 75,
-        "def": 100
+        "cpct": 50,
+        "def": 75,
+        "recharge": 100,
+        "heal": 50
+      }
+    },
+    {
+      "id": "mg-Gorou-HuskOfOpulentDreams",
+      "set": "HuskOfOpulentDreams",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "def_",
+          "critRate_",
+          "heal_"
+        ]
+      },
+      "erFloor": 220,
+      "weights": {
+        "cpct": 50,
+        "def": 75,
+        "recharge": 100,
+        "heal": 50
       }
     }
   ],
@@ -1521,6 +2984,39 @@
     {
       "id": "mg-HuTao-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "hp_"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "hp_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "hp": 80,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-HuTao-ShimenawasReminiscence",
+      "set": "ShimenawasReminiscence",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -1548,6 +3044,10 @@
     {
       "id": "mg-Iansan-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "动能标示攻击力最多提升",
       "mains": {
         "sands": [
@@ -1571,6 +3071,37 @@
       "weights": {
         "atk": 100
       }
+    },
+    {
+      "id": "mg-Iansan-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "动能标示攻击力最多提升",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 185,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 145
+        }
+      ],
+      "weights": {
+        "atk": 100
+      }
     }
   ],
   "Ifa": [
@@ -1581,29 +3112,32 @@
       "mains": {
         "sands": [
           "eleMas",
-          "atk_",
           "enerRech_"
         ],
         "goblet": [
-          "eleMas",
-          "anemo_dmg_"
+          "eleMas"
         ],
         "circlet": [
-          "eleMas",
-          "critRate_",
-          "critDMG_"
+          "eleMas"
         ]
       },
-      "erFloor": 130,
       "weights": {
         "mastery": 100
-      }
+      },
+      "tags": [
+        "damage",
+        "on-field"
+      ]
     }
   ],
   "Illuga": [
     {
       "id": "mg-Illuga-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -1614,8 +3148,49 @@
         ],
         "circlet": [
           "eleMas",
-          "critRate_",
-          "critDMG_"
+          "critRate_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 140
+        }
+      ],
+      "weights": {
+        "cpct": 75,
+        "def": 50,
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-Illuga-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "AubadeOfMorningstarAndMoon",
+        "FlowerOfParadiseLost",
+        "GildedDreams",
+        "Instructor",
+        "NightOfTheSkysUnveiling",
+        "WanderersTroupe"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "critRate_"
         ]
       },
       "erFloor": 180,
@@ -1636,6 +3211,10 @@
     {
       "id": "mg-Ineffa-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1643,13 +3222,11 @@
         ],
         "goblet": [
           "atk_",
-          "eleMas",
-          "electro_dmg_"
+          "eleMas"
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "eleMas"
+          "critDMG_"
         ]
       },
       "weights": {
@@ -1662,6 +3239,10 @@
     {
       "id": "mg-Ineffa-SilkenMoonsSerenade",
       "set": "SilkenMoonsSerenade",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1669,14 +3250,12 @@
         ],
         "goblet": [
           "atk_",
-          "eleMas",
-          "electro_dmg_"
+          "eleMas"
         ],
         "circlet": [
           "critRate_",
           "atk_",
-          "critDMG_",
-          "eleMas"
+          "critDMG_"
         ]
       },
       "weights": {
@@ -1688,28 +3267,6 @@
     }
   ],
   "Jahoda": [
-    {
-      "id": "mg-Jahoda-SilkenMoonsSerenade",
-      "set": "SilkenMoonsSerenade",
-      "mains": {
-        "sands": [
-          "atk_",
-          "enerRech_"
-        ],
-        "goblet": [
-          "atk_"
-        ],
-        "circlet": [
-          "atk_",
-          "heal_"
-        ]
-      },
-      "erFloor": 165,
-      "weights": {
-        "atk": 100,
-        "cpct": 50
-      }
-    },
     {
       "id": "mg-Jahoda-ViridescentVenerer",
       "set": "ViridescentVenerer",
@@ -1726,17 +3283,64 @@
           "heal_"
         ]
       },
-      "erFloor": 165,
+      "erFloor": 200,
       "weights": {
         "atk": 100,
         "cpct": 50
-      }
+      },
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 170
+        }
+      ]
+    },
+    {
+      "id": "mg-Jahoda-SilkenMoonsSerenade",
+      "set": "SilkenMoonsSerenade",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_",
+          "heal_"
+        ]
+      },
+      "erFloor": 200,
+      "weights": {
+        "atk": 100,
+        "cpct": 50
+      },
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 170
+        }
+      ]
     }
   ],
   "Jean": [
     {
       "id": "mg-Jean-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "role": "support",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1754,12 +3358,72 @@
       "weights": {
         "atk": 100
       }
+    },
+    {
+      "id": "mg-Jean-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_",
+          "heal_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "atk": 100
+      }
+    },
+    {
+      "id": "mg-Jean-ViridescentVenerer-damage",
+      "set": "ViridescentVenerer",
+      "role": "damage",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q爆发伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "anemo_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "recharge": 75
+      }
     }
   ],
   "Kachina": [
     {
       "id": "mg-Kachina-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "def_",
@@ -1775,9 +3439,42 @@
           "critDMG_"
         ]
       },
-      "erFloor": 165,
       "weights": {
-        "def": 100
+        "def": 100,
+        "cpct": 100,
+        "cdmg": 100,
+        "recharge": 40,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Kachina-HuskOfOpulentDreams",
+      "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "冲天转转自动伤害",
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_",
+          "geo_dmg_"
+        ],
+        "circlet": [
+          "def_",
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "def": 100,
+        "cpct": 100,
+        "cdmg": 100,
+        "recharge": 50
       }
     }
   ],
@@ -1785,21 +3482,21 @@
     {
       "id": "mg-KaedeharaKazuha-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "扩散反应伤害",
       "mains": {
         "sands": [
           "eleMas",
-          "enerRech_",
-          "atk_"
+          "enerRech_"
         ],
         "goblet": [
-          "eleMas",
-          "anemo_dmg_"
+          "eleMas"
         ],
         "circlet": [
-          "eleMas",
-          "critRate_",
-          "critDMG_"
+          "eleMas"
         ]
       },
       "erFloor": 150,
@@ -1812,6 +3509,11 @@
     {
       "id": "mg-Kaeya-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q单段伤害",
       "mains": {
         "sands": [
           "atk_",
@@ -1826,9 +3528,85 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 120
+        }
+      ],
       "weights": {
+        "atk": 75,
         "cdmg": 100,
         "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Kaeya-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "atk": 30,
+        "cpct": 75,
+        "cdmg": 50,
+        "recharge": 100,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Kaeya-BlizzardStrayer",
+      "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q单段伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critDMG_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 120
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 75
       }
     }
   ],
@@ -1836,6 +3614,38 @@
     {
       "id": "mg-KamisatoAyaka-BlizzardStrayer",
       "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "atk_"
+        ]
+      },
+      "erFloor": 130,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-KamisatoAyaka-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -1861,25 +3671,30 @@
     {
       "id": "mg-KamisatoAyaka-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_",
-          "atk_"
+          "atk_",
+          "enerRech_"
         ],
         "goblet": [
-          "atk_",
-          "cryo_dmg_"
+          "cryo_dmg_",
+          "atk_"
         ],
         "circlet": [
-          "critRate_",
           "critDMG_",
+          "critRate_",
           "atk_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 130,
       "weights": {
         "atk": 75,
-        "cpct": 90
+        "cdmg": 100,
+        "cpct": 100
       }
     }
   ],
@@ -1887,22 +3702,83 @@
     {
       "id": "mg-KamisatoAyato-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "E后瞬水剑三段伤害",
       "mains": {
         "sands": [
           "atk_",
-          "eleMas"
+          "enerRech_"
         ],
         "goblet": [
-          "hydro_dmg_",
-          "eleMas"
+          "hydro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
+      "erFloor": 120,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "hp": 50
+      }
+    },
+    {
+      "id": "mg-KamisatoAyato-HeartOfDepth",
+      "set": "HeartOfDepth",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "E后瞬水剑三段伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hydro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "hp": 50
+      }
+    },
+    {
+      "id": "mg-KamisatoAyato-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "E后瞬水剑三段伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hydro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -1913,29 +3789,90 @@
   ],
   "Kaveh": [
     {
-      "id": "mg-Kaveh-FlowerOfParadiseLost",
-      "set": "FlowerOfParadiseLost",
-      "entry": "Q后绽放伤害",
+      "id": "mg-Kaveh-DeepwoodMemories",
+      "set": "DeepwoodMemories",
+      "tags": [
+        "support",
+        "on-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
-          "eleMas",
           "enerRech_",
-          "atk_"
+          "eleMas"
         ],
         "goblet": [
-          "eleMas",
-          "dendro_dmg_"
+          "eleMas"
         ],
         "circlet": [
           "eleMas",
-          "heal_",
-          "critRate_",
-          "critDMG_"
+          "heal_"
         ]
       },
       "erFloor": 160,
       "weights": {
-        "mastery": 100
+        "mastery": 100,
+        "recharge": 75,
+        "heal": 60,
+        "cpct": 30
+      }
+    },
+    {
+      "id": "mg-Kaveh-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "mastery": 100,
+        "recharge": 75,
+        "heal": 60,
+        "cpct": 30
+      }
+    },
+    {
+      "id": "mg-Kaveh-FlowerOfParadiseLost",
+      "set": "FlowerOfParadiseLost",
+      "tags": [
+        "support",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "mastery": 100,
+        "recharge": 75,
+        "heal": 60,
+        "cpct": 30
       }
     }
   ],
@@ -1943,21 +3880,21 @@
     {
       "id": "mg-Keqing-ThunderingFury",
       "set": "ThunderingFury",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
           "eleMas"
         ],
         "goblet": [
-          "electro_dmg_",
-          "eleMas",
-          "atk_",
-          "physical_dmg_"
+          "electro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "weights": {
@@ -1966,12 +3903,95 @@
         "cpct": 100,
         "mastery": 75
       }
+    },
+    {
+      "id": "mg-Keqing-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-Keqing-Thundersoother",
+      "set": "Thundersoother",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q总伤害",
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "electro_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
     }
   ],
   "Kinich": [
     {
       "id": "mg-Kinich-ObsidianCodex",
       "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "dendro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Kinich-UnfinishedReverie",
+      "set": "UnfinishedReverie",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_"
@@ -1993,8 +4013,17 @@
   ],
   "Kirara": [
     {
-      "id": "mg-Kirara-DeepwoodMemories",
-      "set": "DeepwoodMemories",
+      "id": "mg-Kirara-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "TenacityOfTheMillelith",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "护盾最大吸收量",
       "mains": {
         "sands": [
@@ -2008,7 +4037,32 @@
           "hp_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 120,
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Kirara-DeepwoodMemories",
+      "set": "DeepwoodMemories",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "护盾最大吸收量",
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 120,
       "weights": {
         "hp": 100
       }
@@ -2018,9 +4072,15 @@
     {
       "id": "mg-Klee-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "【魔导·秘仪】「嘭嘭轰击」伤害",
       "mains": {
         "sands": [
-          "atk_"
+          "atk_",
+          "enerRech_"
         ],
         "goblet": [
           "pyro_dmg_"
@@ -2033,12 +4093,49 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
-      }
+        "cpct": 100,
+        "recharge": 50
+      },
+      "erFloor": 110
+    },
+    {
+      "id": "mg-Klee-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "【魔导·秘仪】「嘭嘭轰击」伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "recharge": 50
+      },
+      "erFloor": 110
     },
     {
       "id": "mg-Klee-Instructor",
       "set": "Instructor",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -2055,12 +4152,19 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 50,
+        "dmg": 100
       }
     },
     {
       "id": "mg-Klee-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_"
@@ -2076,7 +4180,8 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "dmg": 100
       }
     }
   ],
@@ -2084,6 +4189,38 @@
     {
       "id": "mg-KujouSara-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-KujouSara-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -2101,7 +4238,9 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "dmg": 100,
+        "recharge": 55
       }
     }
   ],
@@ -2109,27 +4248,46 @@
     {
       "id": "mg-KukiShinobu-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "eleMas",
-          "hp_",
-          "def_",
-          "enerRech_"
+          "eleMas"
         ],
         "goblet": [
-          "eleMas",
-          "hp_",
-          "def_"
+          "eleMas"
         ],
         "circlet": [
           "eleMas",
-          "heal_",
-          "critRate_",
-          "critDMG_",
-          "def_"
+          "heal_"
         ]
       },
-      "erFloor": 140,
+      "weights": {
+        "hp": 100,
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-KukiShinobu-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
       "weights": {
         "hp": 100,
         "mastery": 100
@@ -2152,17 +4310,24 @@
           "atk_"
         ]
       },
-      "erFloor": 150,
       "weights": {
         "atk": 100
-      }
+      },
+      "tags": [
+        "support",
+        "off-field"
+      ]
     }
   ],
   "Lauma": [
     {
-      "id": "mg-Lauma-DeepwoodMemories-support",
-      "set": "DeepwoodMemories",
-      "role": "support",
+      "id": "mg-Lauma-SilkenMoonsSerenade",
+      "set": "SilkenMoonsSerenade",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "eleMas",
@@ -2185,12 +4350,19 @@
       "weights": {
         "cdmg": 50,
         "cpct": 50,
-        "mastery": 100
+        "mastery": 100,
+        "recharge": 75
       }
     },
     {
-      "id": "mg-Lauma-SilkenMoonsSerenade",
-      "set": "SilkenMoonsSerenade",
+      "id": "mg-Lauma-DeepwoodMemories-support",
+      "set": "DeepwoodMemories",
+      "role": "support",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "eleMas",
@@ -2213,13 +4385,53 @@
       "weights": {
         "cdmg": 50,
         "cpct": 50,
-        "mastery": 100
+        "mastery": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Lauma-NightOfTheSkysUnveiling",
+      "set": "NightOfTheSkysUnveiling",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "eleMas"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 110
+        }
+      ],
+      "weights": {
+        "mastery": 100,
+        "cpct": 75,
+        "cdmg": 75
       }
     },
     {
       "id": "mg-Lauma-DeepwoodMemories-damage",
       "set": "DeepwoodMemories",
       "role": "damage",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -2250,6 +4462,10 @@
     {
       "id": "mg-Layla-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -2263,6 +4479,45 @@
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 2
+        }
+      ],
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Layla-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "TenacityOfTheMillelith",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 2
+        }
+      ],
       "weights": {
         "hp": 100
       }
@@ -2272,6 +4527,10 @@
     {
       "id": "mg-Linnea-AubadeOfMorningstarAndMoon",
       "set": "AubadeOfMorningstarAndMoon",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -2289,12 +4548,17 @@
       "weights": {
         "cdmg": 100,
         "cpct": 100,
-        "def": 100
+        "def": 100,
+        "mastery": 50
       }
     },
     {
       "id": "mg-Linnea-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -2312,7 +4576,8 @@
       "weights": {
         "cdmg": 100,
         "cpct": 100,
-        "def": 100
+        "def": 100,
+        "mastery": 50
       }
     }
   ],
@@ -2320,6 +4585,11 @@
     {
       "id": "mg-Lisa-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q每段伤害",
       "mains": {
         "sands": [
           "enerRech_",
@@ -2327,30 +4597,93 @@
           "eleMas"
         ],
         "goblet": [
-          "electro_dmg_",
-          "eleMas"
+          "electro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "erFloor": 180,
       "weights": {
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "atk": 75
       }
+    },
+    {
+      "id": "mg-Lisa-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "recharge": 100,
+        "cpct": 75,
+        "cdmg": 75,
+        "atk": 40,
+        "dmg": 100
+      }
+    },
+    {
+      "id": "mg-Lisa-ThunderingFury",
+      "set": "ThunderingFury",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 50,
+        "recharge": 55,
+        "dmg": 100
+      },
+      "entry": "weights"
     }
   ],
   "Lohen": [
     {
       "id": "mg-Lohen-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "满buff EQ后普攻首段伤害",
       "mains": {
         "sands": [
-          "atk_",
-          "enerRech_"
+          "atk_"
         ],
         "goblet": [
           "cryo_dmg_",
@@ -2361,7 +4694,59 @@
           "critRate_"
         ]
       },
-      "erFloor": 115,
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Lohen-ShimenawasReminiscence",
+      "set": "ShimenawasReminiscence",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "满buff EQ后普攻首段伤害",
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Lohen-BlizzardStrayer",
+      "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "满buff EQ后普攻首段伤害",
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_"
+        ]
+      },
       "weights": {
         "atk": 100,
         "cdmg": 100,
@@ -2376,41 +4761,52 @@
       "mains": {
         "sands": [
           "enerRech_",
-          "atk_",
-          "eleMas",
-          "def_"
+          "atk_"
         ],
         "goblet": [
           "anemo_dmg_",
-          "atk_",
-          "eleMas",
-          "def_"
+          "atk_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "def_",
-          "eleMas"
+          "critRate_"
         ]
       },
-      "erFloor": 165,
+      "erFloor": 180,
       "weights": {
+        "atk": 75,
         "cdmg": 100,
         "cpct": 100
-      }
+      },
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q每段风伤",
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 140
+        }
+      ]
     }
   ],
   "Lyney": [
     {
       "id": "mg-Lyney-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
           "eleMas"
         ],
         "goblet": [
-          "pyro_dmg_"
+          "pyro_dmg_",
+          "atk_"
         ],
         "circlet": [
           "critDMG_",
@@ -2428,6 +4824,10 @@
     {
       "id": "mg-Mavuika-ObsidianCodex",
       "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -2453,6 +4853,10 @@
     {
       "id": "mg-Mavuika-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -2474,23 +4878,89 @@
         "cpct": 100,
         "mastery": 75
       }
+    },
+    {
+      "id": "mg-Mavuika-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "pyro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "dmg": 100
+      }
     }
   ],
   "Mika": [
     {
       "id": "mg-Mika-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "hp_"
         ],
         "goblet": [
           "hp_"
         ],
         "circlet": [
-          "critRate_",
+          "heal_",
           "hp_",
-          "critDMG_"
+          "critRate_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 140
+        }
+      ],
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Mika-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_",
+          "critRate_"
         ]
       },
       "erFloor": 180,
@@ -2509,6 +4979,10 @@
     {
       "id": "mg-Mitya-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -2523,18 +4997,99 @@
           "critRate_"
         ]
       },
-      "erFloor": 110,
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 100,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Mitya-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "E稳态炉心消耗递变信标伤害",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_",
+          "eleMas"
+        ]
+      },
       "weights": {
         "cdmg": 100,
         "cpct": 100,
         "mastery": 100
       }
+    },
+    {
+      "id": "mg-Mitya-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "AubadeOfMorningstarAndMoon",
+        "FlowerOfParadiseLost",
+        "GildedDreams",
+        "Instructor",
+        "NightOfTheSkysUnveiling",
+        "WanderersTroupe"
+      ],
+      "pieces": 2,
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 100,
+        "recharge": 50
+      }
     }
   ],
   "Mona": [
     {
-      "id": "mg-Mona-NoblesseOblige",
-      "set": "NoblesseOblige",
+      "id": "mg-Mona-CelestialGift",
+      "set": "CelestialGift",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -2557,12 +5112,58 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "recharge": 100,
+        "dmg": 75,
+        "mastery": 40,
+        "heal": 30
+      }
+    },
+    {
+      "id": "mg-Mona-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "eleMas",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_",
+          "hydro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "heal_",
+          "eleMas"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "recharge": 100,
+        "dmg": 75,
+        "mastery": 40,
+        "heal": 30
       }
     },
     {
       "id": "mg-Mona-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
@@ -2585,7 +5186,43 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "recharge": 100,
+        "dmg": 75,
+        "mastery": 40,
+        "heal": 30
+      }
+    },
+    {
+      "id": "mg-Mona-ADayCarvedFromRisingWinds",
+      "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q后重击蒸发",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_",
+          "eleMas"
+        ],
+        "goblet": [
+          "hydro_dmg_",
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 50
       }
     }
   ],
@@ -2593,6 +5230,10 @@
     {
       "id": "mg-Mualani-ObsidianCodex",
       "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -2622,6 +5263,12 @@
     {
       "id": "mg-Nahida-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "role": "damage",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "entry": "灭净三业·蔓激化",
       "mains": {
         "sands": [
@@ -2636,8 +5283,7 @@
         "circlet": [
           "critRate_",
           "critDMG_",
-          "eleMas",
-          "heal_"
+          "eleMas"
         ]
       },
       "erFloor": 115,
@@ -2651,10 +5297,16 @@
     {
       "id": "mg-Nahida-GildedDreams",
       "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "dendro_dmg_",
@@ -2663,8 +5315,41 @@
         "circlet": [
           "critRate_",
           "critDMG_",
+          "eleMas"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 100
+      },
+      "entry": "灭净三业·蔓激化"
+    },
+    {
+      "id": "mg-Nahida-GoldenTroupe",
+      "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "entry": "灭净三业·蔓激化",
+      "mains": {
+        "sands": [
           "eleMas",
-          "heal_"
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "dendro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "eleMas"
         ]
       },
       "erFloor": 115,
@@ -2674,12 +5359,45 @@
         "cpct": 100,
         "mastery": 100
       }
+    },
+    {
+      "id": "mg-Nahida-DeepwoodMemories-support",
+      "set": "DeepwoodMemories",
+      "role": "support",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "mastery": 100,
+        "recharge": 55,
+        "heal": 30
+      }
     }
   ],
   "Navia": [
     {
       "id": "mg-Navia-NighttimeWhispersInTheEchoingWoods",
       "set": "NighttimeWhispersInTheEchoingWoods",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -2695,7 +5413,13 @@
           "critRate_"
         ]
       },
-      "erFloor": 110,
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 110
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -2707,6 +5431,10 @@
     {
       "id": "mg-Nefer-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas"
@@ -2731,9 +5459,14 @@
     {
       "id": "mg-Neuvillette-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
-          "hp_"
+          "hp_",
+          "enerRech_"
         ],
         "goblet": [
           "hp_",
@@ -2741,9 +5474,11 @@
         ],
         "circlet": [
           "critDMG_",
-          "critRate_"
+          "critRate_",
+          "hp_"
         ]
       },
+      "erFloor": 110,
       "weights": {
         "cdmg": 100,
         "cpct": 100,
@@ -2755,6 +5490,11 @@
     {
       "id": "mg-Nicole-CelestialGift",
       "set": "CelestialGift",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -2767,9 +5507,79 @@
           "atk_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 140,
       "weights": {
-        "atk": 100
+        "atk": 100,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Nicole-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 140,
+      "weights": {
+        "atk": 100,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Nicole-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 140,
+      "weights": {
+        "atk": 100,
+        "recharge": 50
       }
     }
   ],
@@ -2777,6 +5587,15 @@
     {
       "id": "mg-Nilou-VourukashasGlow",
       "set": "VourukashasGlow",
+      "sets": [
+        "TenacityOfTheMillelith",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_"
@@ -2789,12 +5608,17 @@
         ]
       },
       "weights": {
-        "hp": 100
+        "hp": 100,
+        "mastery": 75
       }
     },
     {
       "id": "mg-Nilou-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_"
@@ -2807,28 +5631,32 @@
         ]
       },
       "weights": {
-        "hp": 100
+        "hp": 100,
+        "mastery": 75
       }
     },
     {
       "id": "mg-Nilou-Instructor",
       "set": "Instructor",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "hp_"
         ],
         "goblet": [
-          "hp_",
-          "hydro_dmg_"
+          "hp_"
         ],
         "circlet": [
-          "hp_",
-          "critRate_",
-          "critDMG_"
+          "hp_"
         ]
       },
       "weights": {
-        "hp": 100
+        "hp": 100,
+        "mastery": 50
       }
     }
   ],
@@ -2836,6 +5664,11 @@
     {
       "id": "mg-Ningguang-NighttimeWhispersInTheEchoingWoods",
       "set": "NighttimeWhispersInTheEchoingWoods",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -2847,10 +5680,10 @@
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "heal_"
+          "critRate_"
         ]
       },
+      "erFloor": 110,
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -2860,6 +5693,10 @@
     {
       "id": "mg-Ningguang-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -2871,10 +5708,10 @@
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "heal_"
+          "critRate_"
         ]
       },
+      "erFloor": 110,
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -2886,10 +5723,15 @@
     {
       "id": "mg-Noelle-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "def_",
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "geo_dmg_",
@@ -2904,16 +5746,22 @@
       "weights": {
         "cdmg": 100,
         "cpct": 100,
-        "def": 100
+        "def": 100,
+        "atk": 50
       }
     },
     {
       "id": "mg-Noelle-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "def_",
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "def_",
@@ -2928,7 +5776,8 @@
       "weights": {
         "cdmg": 100,
         "cpct": 100,
-        "def": 100
+        "def": 100,
+        "atk": 50
       }
     }
   ],
@@ -2937,11 +5786,15 @@
       "id": "mg-Odette-HeartOfTheFurnace-damage",
       "set": "HeartOfTheFurnace",
       "role": "damage",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "EE破晓终奏星超导伤害",
       "mains": {
         "sands": [
           "atk_",
-          "eleMas",
-          "enerRech_"
+          "eleMas"
         ],
         "goblet": [
           "atk_",
@@ -2952,7 +5805,35 @@
           "critRate_"
         ]
       },
-      "erFloor": 120,
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 50
+      }
+    },
+    {
+      "id": "mg-Odette-DisenchantmentInDeepShadow",
+      "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "EE破晓终奏星超导伤害",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
       "weights": {
         "atk": 100,
         "cdmg": 100,
@@ -2964,6 +5845,10 @@
       "id": "mg-Odette-HeartOfTheFurnace-recharge",
       "set": "HeartOfTheFurnace",
       "role": "recharge",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -2984,7 +5869,8 @@
         "atk": 100,
         "cdmg": 100,
         "cpct": 100,
-        "mastery": 50
+        "mastery": 50,
+        "recharge": 50
       }
     }
   ],
@@ -2992,6 +5878,11 @@
     {
       "id": "mg-Ororon-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "atk_",
@@ -3009,14 +5900,15 @@
       "erFloor": 120,
       "erFloorAt": [
         {
-          "constellation": 4,
-          "erFloor": 115
+          "constellation": 4
         }
       ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "recharge": 75,
+        "dmg": 75
       }
     }
   ],
@@ -3024,6 +5916,10 @@
     {
       "id": "mg-Prune-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -3037,20 +5933,29 @@
           "atk_"
         ]
       },
-      "erFloor": 165,
+      "erFloor": 190,
       "erFloorAt": [
         {
           "constellation": 1,
-          "erFloor": 135
+          "erFloor": 160
+        },
+        {
+          "constellation": 6,
+          "erFloor": 150
         }
       ],
       "weights": {
-        "atk": 100
+        "atk": 100,
+        "recharge": 75
       }
     },
     {
       "id": "mg-Prune-CelestialGift",
       "set": "CelestialGift",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -3064,22 +5969,67 @@
           "atk_"
         ]
       },
-      "erFloor": 165,
+      "erFloor": 190,
       "erFloorAt": [
         {
           "constellation": 1,
-          "erFloor": 135
+          "erFloor": 160
+        },
+        {
+          "constellation": 6,
+          "erFloor": 150
         }
       ],
       "weights": {
-        "atk": 100
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Prune-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 190,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 160
+        },
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 75
       }
     }
   ],
   "Qiqi": [
     {
-      "id": "mg-Qiqi-OceanHuedClam",
-      "set": "OceanHuedClam",
+      "id": "mg-Qiqi-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3089,33 +6039,52 @@
           "atk_"
         ],
         "circlet": [
+          "atk_",
           "heal_"
         ]
       },
-      "erFloor": 165,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
       "weights": {
         "atk": 100,
-        "cdmg": 100,
-        "cpct": 100
+        "recharge": 55
       }
     },
     {
-      "id": "mg-Qiqi-TenacityOfTheMillelith",
-      "set": "TenacityOfTheMillelith",
+      "id": "mg-Qiqi-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "off-field",
+        "on-field"
+      ],
       "mains": {
         "sands": [
+          "atk_",
           "enerRech_"
         ],
         "goblet": [
           "atk_"
         ],
         "circlet": [
+          "heal_",
           "atk_"
         ]
       },
-      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
       "weights": {
-        "atk": 100
+        "atk": 100,
+        "recharge": 55,
+        "heal": 100
       }
     }
   ],
@@ -3123,6 +6092,10 @@
     {
       "id": "mg-RaidenShogun-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -3131,13 +6104,11 @@
         ],
         "goblet": [
           "atk_",
-          "electro_dmg_",
-          "eleMas"
+          "electro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "erFloor": 200,
@@ -3146,26 +6117,97 @@
         "cdmg": 100,
         "cpct": 100
       }
+    },
+    {
+      "id": "mg-RaidenShogun-FlowerOfParadiseLost",
+      "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas"
+        ]
+      },
+      "weights": {
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-RaidenShogun-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas"
+        ]
+      },
+      "weights": {
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-RaidenShogun-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas"
+        ]
+      },
+      "weights": {
+        "mastery": 100
+      }
     }
   ],
   "Razor": [
     {
       "id": "mg-Razor-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q协同攻击首段",
       "mains": {
         "sands": [
-          "atk_",
-          "eleMas"
+          "atk_"
         ],
         "goblet": [
           "atk_",
-          "electro_dmg_",
-          "eleMas"
+          "electro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "weights": {
@@ -3173,17 +6215,49 @@
         "cdmg": 100,
         "cpct": 100
       }
+    },
+    {
+      "id": "mg-Razor-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "critRate_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "mastery": 100,
+        "recharge": 50,
+        "cpct": 25
+      }
     }
   ],
   "Rosaria": [
     {
       "id": "mg-Rosaria-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_",
-          "atk_",
-          "eleMas"
+          "atk_"
         ],
         "goblet": [
           "atk_",
@@ -3195,9 +6269,88 @@
         ]
       },
       "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 125
+        }
+      ],
       "weights": {
+        "atk": 50,
+        "cdmg": 50,
+        "cpct": 100,
+        "recharge": 75,
+        "dmg": 50
+      }
+    },
+    {
+      "id": "mg-Rosaria-BlizzardStrayer",
+      "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q技能伤害(2段)",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 125
+        }
+      ],
+      "weights": {
+        "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 75,
+        "recharge": 55
+      }
+    },
+    {
+      "id": "mg-Rosaria-EmblemOfSeveredFate",
+      "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q技能伤害(2段)",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 125
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 75,
+        "recharge": 55
       }
     }
   ],
@@ -3205,6 +6358,10 @@
     {
       "id": "mg-Sandrone-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3217,11 +6374,10 @@
         ],
         "circlet": [
           "critDMG_",
-          "atk_",
           "critRate_"
         ]
       },
-      "erFloor": 130,
+      "erFloor": 125,
       "weights": {
         "atk": 100,
         "cdmg": 100,
@@ -3234,6 +6390,10 @@
     {
       "id": "mg-SangonomiyaKokomi-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_",
@@ -3246,7 +6406,6 @@
           "heal_"
         ]
       },
-      "erFloor": 150,
       "weights": {
         "hp": 100
       }
@@ -3254,6 +6413,10 @@
     {
       "id": "mg-SangonomiyaKokomi-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -3269,13 +6432,17 @@
       },
       "erFloor": 130,
       "weights": {
-        "hp": 100,
+        "hp": 50,
         "mastery": 100
       }
     },
     {
       "id": "mg-SangonomiyaKokomi-OceanHuedClam",
       "set": "OceanHuedClam",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "开Q普攻三段总伤",
       "mains": {
         "sands": [
@@ -3303,6 +6470,7 @@
       "mains": {
         "sands": [
           "enerRech_",
+          "atk_",
           "eleMas"
         ],
         "goblet": [
@@ -3314,17 +6482,26 @@
           "eleMas"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 200,
       "weights": {
         "atk": 100,
         "mastery": 70
-      }
+      },
+      "tags": [
+        "support",
+        "off-field"
+      ]
     }
   ],
   "Sethos": [
     {
       "id": "mg-Sethos-WanderersTroupe",
       "set": "WanderersTroupe",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q后普攻三段激化",
       "mains": {
         "sands": [
           "eleMas",
@@ -3336,11 +6513,39 @@
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
-      "erFloor": 130,
+      "erFloor": 120,
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-Sethos-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "Q后普攻三段激化",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
       "weights": {
         "cdmg": 100,
         "cpct": 100,
@@ -3352,9 +6557,55 @@
     {
       "id": "mg-Shenhe-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "atk": 100
+      }
+    },
+    {
+      "id": "mg-Shenhe-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "atk_"
@@ -3373,6 +6624,10 @@
     {
       "id": "mg-ShikanoinHeizou-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3387,6 +6642,12 @@
           "critRate_"
         ]
       },
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -3398,6 +6659,11 @@
     {
       "id": "mg-Sigewinne-SongOfDaysPast",
       "set": "SongOfDaysPast",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "hp_"
@@ -3411,9 +6677,35 @@
         ]
       },
       "weights": {
-        "cdmg": 30,
+        "hp": 100,
+        "heal": 50,
+        "cpct": 30
+      }
+    },
+    {
+      "id": "mg-Sigewinne-OceanHuedClam",
+      "set": "OceanHuedClam",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_",
+          "heal_"
+        ]
+      },
+      "weights": {
+        "hp": 100,
+        "heal": 75,
         "cpct": 30,
-        "hp": 100
+        "cdmg": 30
       }
     }
   ],
@@ -3421,6 +6713,63 @@
     {
       "id": "mg-Skirk-FinaleOfTheDeepGalleries",
       "set": "FinaleOfTheDeepGalleries",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Skirk-BlizzardStrayer",
+      "set": "BlizzardStrayer",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Skirk-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_"
@@ -3445,6 +6794,11 @@
     {
       "id": "mg-Sucrose-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "on-field",
+        "off-field"
+      ],
       "entry": "扩散反应伤害",
       "mains": {
         "sands": [
@@ -3457,11 +6811,34 @@
         "circlet": [
           "eleMas",
           "critRate_",
-          "critDMG_",
           "heal_"
         ]
       },
       "erFloor": 170,
+      "weights": {
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-Sucrose-Instructor",
+      "set": "Instructor",
+      "tags": [
+        "support",
+        "on-field",
+        "off-field"
+      ],
+      "entry": "为队友提升精通",
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas"
+        ]
+      },
       "weights": {
         "mastery": 100
       }
@@ -3471,6 +6848,10 @@
     {
       "id": "mg-Tartaglia-NymphsDream",
       "set": "NymphsDream",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3484,7 +6865,35 @@
           "critRate_"
         ]
       },
-      "erFloor": 130,
+      "erFloor": 110,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-Tartaglia-HeartOfDepth",
+      "set": "HeartOfDepth",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hydro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 110,
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -3495,31 +6904,75 @@
     {
       "id": "mg-Tartaglia-NoblesseOblige",
       "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "开E后Q伤害",
       "mains": {
         "sands": [
-          "enerRech_",
-          "atk_"
+          "atk_",
+          "enerRech_"
         ],
         "goblet": [
-          "atk_",
           "hydro_dmg_"
         ],
         "circlet": [
-          "critRate_",
-          "critDMG_"
+          "critDMG_",
+          "critRate_"
         ]
       },
-      "erFloor": 150,
       "weights": {
         "atk": 75,
-        "cpct": 100
-      }
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      },
+      "erFloor": 110
     }
   ],
   "Thoma": [
     {
+      "id": "mg-Thoma-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "E基础护盾量",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 210,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 170
+        }
+      ],
+      "weights": {
+        "hp": 100,
+        "recharge": 100,
+        "cpct": 30
+      }
+    },
+    {
       "id": "mg-Thoma-FlowerOfParadiseLost",
       "set": "FlowerOfParadiseLost",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "entry": "weights",
       "mains": {
         "sands": [
@@ -3533,7 +6986,7 @@
           "eleMas"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 210,
       "erFloorAt": [
         {
           "constellation": 4,
@@ -3543,12 +6996,90 @@
       "weights": {
         "mastery": 100
       }
+    },
+    {
+      "id": "mg-Thoma-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "CelestialGift",
+        "EmblemOfSeveredFate",
+        "EmpyreanSojourn",
+        "Scholar",
+        "SilkenMoonsSerenade",
+        "TenacityOfTheMillelith",
+        "TheExile",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "E基础护盾量",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 210,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 170
+        }
+      ],
+      "weights": {
+        "hp": 100,
+        "recharge": 100,
+        "cpct": 30
+      }
     }
   ],
   "Tighnari": [
     {
       "id": "mg-Tighnari-WanderersTroupe",
       "set": "WanderersTroupe",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_"
+        ],
+        "goblet": [
+          "dendro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 90
+      }
+    },
+    {
+      "id": "mg-Tighnari-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -3574,6 +7105,11 @@
     {
       "id": "mg-TravelerCryo-DisenchantmentInDeepShadow",
       "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3588,11 +7124,74 @@
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
       "weights": {
         "atk": 100,
         "cdmg": 100,
         "cpct": 100,
-        "mastery": 75
+        "mastery": 50
+      }
+    },
+    {
+      "id": "mg-TravelerCryo-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 25,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-TravelerCryo-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 25,
+        "recharge": 75
       }
     }
   ],
@@ -3600,6 +7199,10 @@
     {
       "id": "mg-TravelerDendro-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_"
@@ -3618,12 +7221,46 @@
         "cdmg": 100,
         "cpct": 100
       }
+    },
+    {
+      "id": "mg-TravelerDendro-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_"
+        ],
+        "goblet": [
+          "dendro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "recharge": 75,
+        "dmg": 100
+      }
     }
   ],
   "TravelerPyro": [
     {
       "id": "mg-TravelerPyro-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
       "mains": {
         "sands": [
           "enerRech_"
@@ -3638,18 +7275,27 @@
       },
       "erFloor": 165,
       "weights": {
+        "recharge": 100,
+        "cpct": 100,
         "cdmg": 100,
-        "cpct": 100
+        "atk": 50,
+        "dmg": 100
       }
     }
   ],
   "Valeriy": [
     {
-      "id": "mg-Valeriy-HeartOfTheFurnace",
-      "set": "HeartOfTheFurnace",
+      "id": "mg-Valeriy-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "星超导反应伤害增加",
       "mains": {
         "sands": [
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
           "atk_"
@@ -3658,15 +7304,125 @@
           "atk_"
         ]
       },
-      "erFloor": 145,
+      "erFloor": 135,
       "erFloorAt": [
         {
-          "constellation": 1,
-          "erFloor": 125
+          "constellation": 1
         }
       ],
       "weights": {
-        "atk": 100
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Valeriy-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "星超导反应伤害增加",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 135,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Valeriy-Instructor",
+      "set": "Instructor",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 135,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Valeriy-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "星超导反应伤害增加",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 135,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 75
       }
     }
   ],
@@ -3674,6 +7430,10 @@
     {
       "id": "mg-Varesa-LongNightsOath",
       "set": "LongNightsOath",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3689,6 +7449,43 @@
         ]
       },
       "erFloor": 115,
+      "erFloorAt": [
+        {
+          "constellation": 6
+        }
+      ],
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Varesa-ObsidianCodex",
+      "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "electro_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_"
+        ]
+      },
+      "erFloor": 115,
+      "erFloorAt": [
+        {
+          "constellation": 6
+        }
+      ],
       "weights": {
         "atk": 90,
         "cdmg": 100,
@@ -3700,12 +7497,80 @@
     {
       "id": "mg-Varka-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_"
         ],
         "goblet": [
           "atk_",
+          "pyro_dmg_",
+          "hydro_dmg_",
+          "electro_dmg_",
+          "cryo_dmg_",
+          "anemo_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Varka-ShimenawasReminiscence",
+      "set": "ShimenawasReminiscence",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "atk_",
+          "pyro_dmg_",
+          "hydro_dmg_",
+          "electro_dmg_",
+          "cryo_dmg_",
+          "anemo_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Varka-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_"
+        ],
+        "goblet": [
+          "atk_",
+          "pyro_dmg_",
+          "hydro_dmg_",
+          "electro_dmg_",
+          "cryo_dmg_",
           "anemo_dmg_"
         ],
         "circlet": [
@@ -3724,6 +7589,67 @@
     {
       "id": "mg-Venti-ADayCarvedFromRisingWinds",
       "set": "ADayCarvedFromRisingWinds",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "anemo_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 140,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Venti-ViridescentVenerer",
+      "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "off-field",
+        "on-field"
+      ],
+      "entry": "扩散反应伤害",
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "cpct": 50,
+        "mastery": 75
+      },
+      "role": "support"
+    },
+    {
+      "id": "mg-Venti-ViridescentVenerer-damage",
+      "set": "ViridescentVenerer",
+      "role": "damage",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "Q单段伤害",
       "mains": {
         "sands": [
           "atk_",
@@ -3742,33 +7668,8 @@
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
-      }
-    },
-    {
-      "id": "mg-Venti-ViridescentVenerer",
-      "set": "ViridescentVenerer",
-      "entry": "扩散反应伤害",
-      "mains": {
-        "sands": [
-          "enerRech_",
-          "atk_"
-        ],
-        "goblet": [
-          "eleMas",
-          "anemo_dmg_",
-          "atk_"
-        ],
-        "circlet": [
-          "eleMas",
-          "critRate_",
-          "critDMG_"
-        ]
-      },
-      "erFloor": 160,
-      "weights": {
-        "cpct": 50,
-        "mastery": 75
+        "cpct": 100,
+        "recharge": 75
       }
     }
   ],
@@ -3776,6 +7677,10 @@
     {
       "id": "mg-Vesna-ScarletProof",
       "set": "ScarletProof",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3791,7 +7696,7 @@
           "critDMG_"
         ]
       },
-      "erFloor": 115,
+      "erFloor": 110,
       "weights": {
         "atk": 100,
         "cdmg": 100,
@@ -3804,6 +7709,60 @@
     {
       "id": "mg-Vodyanitsa-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Vodyanitsa-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Vodyanitsa-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "TenacityOfTheMillelith",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_"
@@ -3824,6 +7783,11 @@
     {
       "id": "mg-Wanderer-DesertPavilionChronicle",
       "set": "DesertPavilionChronicle",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "开E后首段普攻",
       "mains": {
         "sands": [
           "atk_"
@@ -3834,8 +7798,34 @@
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Wanderer-ShimenawasReminiscence",
+      "set": "ShimenawasReminiscence",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "开E后首段普攻",
+      "mains": {
+        "sands": [
           "atk_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
         ]
       },
       "weights": {
@@ -3847,6 +7837,11 @@
     {
       "id": "mg-Wanderer-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "开E后首段普攻",
       "mains": {
         "sands": [
           "atk_"
@@ -3857,8 +7852,7 @@
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "atk_"
+          "critDMG_"
         ]
       },
       "weights": {
@@ -3870,8 +7864,40 @@
   ],
   "Wriothesley": [
     {
+      "id": "mg-Wriothesley-DisenchantmentInDeepShadow",
+      "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 50
+      }
+    },
+    {
       "id": "mg-Wriothesley-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "entry": "一轮普攻5A接重击",
       "mains": {
         "sands": [
@@ -3880,8 +7906,7 @@
         ],
         "goblet": [
           "cryo_dmg_",
-          "atk_",
-          "eleMas"
+          "atk_"
         ],
         "circlet": [
           "critDMG_",
@@ -3894,38 +7919,16 @@
         "cdmg": 100,
         "cpct": 100
       }
-    },
-    {
-      "id": "mg-Wriothesley-DisenchantmentInDeepShadow",
-      "set": "DisenchantmentInDeepShadow",
-      "mains": {
-        "sands": [
-          "atk_",
-          "eleMas"
-        ],
-        "goblet": [
-          "atk_",
-          "eleMas",
-          "cryo_dmg_"
-        ],
-        "circlet": [
-          "critDMG_",
-          "critRate_",
-          "atk_"
-        ]
-      },
-      "weights": {
-        "atk": 90,
-        "cdmg": 100,
-        "cpct": 100,
-        "mastery": 50
-      }
     }
   ],
   "Xiangling": [
     {
       "id": "mg-Xiangling-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -3938,15 +7941,47 @@
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 200,
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 75,
+        "recharge": 55
+      }
+    },
+    {
+      "id": "mg-Xiangling-CrimsonWitchOfFlames",
+      "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_",
+          "eleMas"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 200,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75,
+        "recharge": 55
       }
     }
   ],
@@ -3954,6 +7989,85 @@
     {
       "id": "mg-Xianyun-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "仙力助推下落攻击伤害提升值",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Xianyun-SongOfDaysPast",
+      "set": "SongOfDaysPast",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "仙力助推下落攻击伤害提升值",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Xianyun-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "CelestialGift",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EmblemOfSeveredFate",
+        "EmpyreanSojourn",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "Scholar",
+        "ShimenawasReminiscence",
+        "SilkenMoonsSerenade",
+        "TheExile",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "entry": "仙力助推下落攻击伤害提升值",
       "mains": {
         "sands": [
@@ -3976,34 +8090,38 @@
     {
       "id": "mg-Xianyun-LongNightsOath",
       "set": "LongNightsOath",
-      "entry": "E三段跳冲击波伤害",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "仙力助推下落攻击伤害提升值",
       "mains": {
         "sands": [
-          "atk_",
-          "enerRech_"
+          "enerRech_",
+          "atk_"
         ],
         "goblet": [
-          "atk_",
-          "anemo_dmg_"
+          "atk_"
         ],
         "circlet": [
-          "critRate_",
-          "critDMG_",
           "atk_"
         ]
       },
-      "erFloor": 115,
+      "erFloor": 160,
       "weights": {
         "atk": 100,
-        "cdmg": 100,
-        "cpct": 100
+        "recharge": 75
       }
     }
   ],
   "Xiao": [
     {
-      "id": "mg-Xiao-VermillionHereafter",
-      "set": "VermillionHereafter",
+      "id": "mg-Xiao-LongNightsOath",
+      "set": "LongNightsOath",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -4014,11 +8132,51 @@
           "atk_"
         ],
         "circlet": [
-          "critDMG_",
-          "critRate_"
+          "critRate_",
+          "critDMG_"
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 120
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Xiao-VermillionHereafter",
+      "set": "VermillionHereafter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 120
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -4028,6 +8186,10 @@
     {
       "id": "mg-Xiao-MarechausseeHunter",
       "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -4043,6 +8205,12 @@
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 120
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -4054,6 +8222,10 @@
     {
       "id": "mg-Xilonen-ScrollOfTheHeroOfCinderCity",
       "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -4068,7 +8240,31 @@
       },
       "erFloor": 150,
       "weights": {
-        "cdmg": 50,
+        "cpct": 50,
+        "def": 100
+      }
+    },
+    {
+      "id": "mg-Xilonen-ArchaicPetra",
+      "set": "ArchaicPetra",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "def_"
+        ]
+      },
+      "erFloor": 150,
+      "weights": {
         "cpct": 50,
         "def": 100
       }
@@ -4076,6 +8272,10 @@
     {
       "id": "mg-Xilonen-Instructor",
       "set": "Instructor",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -4098,34 +8298,109 @@
     {
       "id": "mg-Xingqiu-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "entry": "雨帘剑伤害",
       "mains": {
         "sands": [
           "enerRech_",
-          "atk_",
-          "eleMas"
+          "atk_"
         ],
         "goblet": [
-          "hydro_dmg_",
-          "eleMas"
+          "hydro_dmg_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "eleMas"
+          "critRate_"
         ]
       },
       "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
         "cpct": 100
       }
+    },
+    {
+      "id": "mg-Xingqiu-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "hydro_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 180,
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "dmg": 100
+      }
     }
   ],
   "YaeMiko": [
     {
+      "id": "mg-YaeMiko-DisenchantmentInDeepShadow",
+      "set": "DisenchantmentInDeepShadow",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 90,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 50
+      }
+    },
+    {
       "id": "mg-YaeMiko-GoldenTroupe",
       "set": "GoldenTroupe",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "entry": "叄阶杀生樱伤害",
       "mains": {
         "sands": [
@@ -4140,11 +8415,15 @@
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "eleMas"
+          "critDMG_"
         ]
       },
       "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
       "weights": {
         "atk": 75,
         "cdmg": 100,
@@ -4152,54 +8431,26 @@
       }
     },
     {
-      "id": "mg-YaeMiko-DisenchantmentInDeepShadow",
-      "set": "DisenchantmentInDeepShadow",
-      "mains": {
-        "sands": [
-          "atk_",
-          "enerRech_",
-          "eleMas"
-        ],
-        "goblet": [
-          "atk_",
-          "eleMas",
-          "electro_dmg_"
-        ],
-        "circlet": [
-          "critRate_",
-          "critDMG_",
-          "eleMas"
-        ]
-      },
-      "erFloor": 120,
-      "weights": {
-        "atk": 90,
-        "cdmg": 100,
-        "cpct": 100,
-        "mastery": 50
-      }
-    },
-    {
       "id": "mg-YaeMiko-HeartOfTheFurnace",
       "set": "HeartOfTheFurnace",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
-          "enerRech_",
           "eleMas"
         ],
         "goblet": [
           "atk_",
-          "eleMas",
-          "electro_dmg_"
+          "eleMas"
         ],
         "circlet": [
           "critRate_",
-          "critDMG_",
-          "eleMas"
+          "critDMG_"
         ]
       },
-      "erFloor": 120,
       "weights": {
         "atk": 90,
         "cdmg": 100,
@@ -4212,29 +8463,59 @@
     {
       "id": "mg-Yanfei-CrimsonWitchOfFlames",
       "set": "CrimsonWitchOfFlames",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
-          "eleMas",
-          "enerRech_"
+          "eleMas"
         ],
         "goblet": [
           "pyro_dmg_",
           "eleMas",
-          "atk_",
-          "hp_"
+          "atk_"
         ],
         "circlet": [
           "critDMG_",
-          "critRate_",
-          "hp_",
-          "heal_"
+          "critRate_"
         ]
       },
       "weights": {
         "atk": 75,
         "cdmg": 100,
-        "cpct": 100
+        "cpct": 100,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-Yanfei-WanderersTroupe",
+      "set": "WanderersTroupe",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "eleMas",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
       }
     }
   ],
@@ -4242,6 +8523,10 @@
     {
       "id": "mg-Yaoyao-DeepwoodMemories",
       "set": "DeepwoodMemories",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "enerRech_",
@@ -4251,12 +8536,40 @@
           "hp_"
         ],
         "circlet": [
+          "hp_",
+          "heal_"
+        ]
+      },
+      "erFloor": 120,
+      "weights": {
+        "hp": 100,
+        "heal": 100
+      }
+    },
+    {
+      "id": "mg-Yaoyao-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
           "hp_"
         ]
       },
-      "erFloor": 180,
+      "erFloor": 120,
       "weights": {
-        "hp": 100
+        "hp": 100,
+        "heal": 100
       }
     }
   ],
@@ -4264,6 +8577,10 @@
     {
       "id": "mg-Yelan-EmblemOfSeveredFate",
       "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
       "entry": "Q协同单段伤害",
       "mains": {
         "sands": [
@@ -4279,11 +8596,11 @@
           "critDMG_"
         ]
       },
-      "erFloor": 150,
+      "erFloor": 170,
       "erFloorAt": [
         {
           "constellation": 1,
-          "erFloor": 120
+          "erFloor": 150
         }
       ],
       "weights": {
@@ -4291,12 +8608,52 @@
         "cpct": 100,
         "hp": 80
       }
+    },
+    {
+      "id": "mg-Yelan-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hydro_dmg_",
+          "hp_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 170,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "hp": 80,
+        "cpct": 100,
+        "cdmg": 100,
+        "dmg": 100
+      }
     }
   ],
   "Yoimiya": [
     {
       "id": "mg-Yoimiya-ShimenawasReminiscence",
       "set": "ShimenawasReminiscence",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -4321,6 +8678,38 @@
     {
       "id": "mg-Yoimiya-EchoesOfAnOffering",
       "set": "EchoesOfAnOffering",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "pyro_dmg_",
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Yoimiya-MarechausseeHunter",
+      "set": "MarechausseeHunter",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "atk_",
@@ -4347,6 +8736,10 @@
     {
       "id": "mg-YumemizukiMizuki-ScarletProof",
       "set": "ScarletProof",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "eleMas",
@@ -4362,6 +8755,11 @@
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
       "weights": {
         "cdmg": 100,
         "cpct": 100,
@@ -4371,6 +8769,11 @@
     {
       "id": "mg-YumemizukiMizuki-ViridescentVenerer",
       "set": "ViridescentVenerer",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "扩散反应伤害",
       "mains": {
         "sands": [
           "eleMas",
@@ -4380,13 +8783,49 @@
           "eleMas"
         ],
         "circlet": [
-          "eleMas",
-          "critRate_",
-          "critDMG_"
+          "eleMas"
         ]
       },
       "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
       "weights": {
+        "mastery": 100
+      }
+    },
+    {
+      "id": "mg-YumemizukiMizuki-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_",
+          "eleMas"
+        ]
+      },
+      "erFloor": 130,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
         "mastery": 100
       }
     }
@@ -4395,6 +8834,10 @@
     {
       "id": "mg-YunJin-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -4415,6 +8858,10 @@
     {
       "id": "mg-YunJin-ArchaicPetra",
       "set": "ArchaicPetra",
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "def_",
@@ -4437,6 +8884,37 @@
     {
       "id": "mg-Zhongli-TenacityOfTheMillelith",
       "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
+      "id": "mg-Zhongli-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "TenacityOfTheMillelith",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
       "mains": {
         "sands": [
           "hp_"
@@ -4457,6 +8935,10 @@
     {
       "id": "mg-Zibai-NightOfTheSkysUnveiling",
       "set": "NightOfTheSkysUnveiling",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
       "mains": {
         "sands": [
           "def_"

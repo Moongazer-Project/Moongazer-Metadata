@@ -1,0 +1,62 @@
+{
+  "game": "7.3",
+  "sources": {
+    "animeGameData": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce",
+    "miaoPlugin": "e7fa3fef6d102775e63d7824dfdaf0fef70ebe91",
+    "genshinOptimizer": "39eccbe92791c5ca4f43d52dbfc91c93378f6bd0"
+  },
+  "files": {
+    "activities.json": {
+      "sha256": "6c99e06a564c0a5da46ffda6fb77bf3993e5220ff009c34e2b30e8adf22a5a20",
+      "size": 26100
+    },
+    "builds.json": {
+      "sha256": "242024ae1c90f65ee440021a97cd99b1f3ae627106f6bbca119b98a73c20ce18",
+      "size": 371215
+    },
+    "collection.json": {
+      "sha256": "458f390cb9700d239e96b8ee950b785940327a89a32b925e5e7a4e22cda5715f",
+      "size": 1280850
+    },
+    "damageRules.ts": {
+      "sha256": "70cf10ed8626e8630023076196074d6d57839486e6955c540fd10b0586cb4910",
+      "size": 651907
+    },
+    "en/activities.json": {
+      "sha256": "8241bc73475182b1fa4e2c86e89b381e61ce1eb97f421a822433ae18d0707dd0",
+      "size": 28982
+    },
+    "en/collection.json": {
+      "sha256": "a9af342a4f388587a59c63a6fc609028a57c99c2b6f9a478e647fe7acdb3263f",
+      "size": 1370093
+    },
+    "en/names.json": {
+      "sha256": "dc45b49b52b427406dbf0d887410b684f1a0827e85445cfd56840585aed76b0f",
+      "size": 1800612
+    },
+    "en/overview.json": {
+      "sha256": "24f0647e9647712431743d31187c618462756849d99806f669fb50c9ff4c3d79",
+      "size": 72623
+    },
+    "en/wishes.json": {
+      "sha256": "200df34395afcc4a18363c9683a2e091d54a08fc06d1b2a51b90f6fda7536625",
+      "size": 280074
+    },
+    "names.json": {
+      "sha256": "c4a86644702c35cf79c6e2bc15f5d50ead3254c6886c78cd4263c933a80fe3c6",
+      "size": 1627071
+    },
+    "overview.json": {
+      "sha256": "38fe72dc2f1b95e0ccba0f6347cc7557e0f00020e27b959b5b664a807930dcfc",
+      "size": 66742
+    },
+    "planner.json": {
+      "sha256": "0ffa23a84dd96f10b1e8419e46e001fc2022a0738e136fa34ec9bd5dbefc6e97",
+      "size": 330198
+    },
+    "wishes.json": {
+      "sha256": "2392027474cfd3e46e3f49370a1835f11685e370f4556df2887b8159c16f9e04",
+      "size": 262046
+    }
+  }
+}

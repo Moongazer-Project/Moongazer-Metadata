@@ -944,6 +944,11 @@
           {
             "character": "Rosaria",
             "build": "mg-Rosaria-BlizzardStrayer"
+          },
+          {
+            "character": "Layla",
+            "build": "mg-Layla-TenacityOfTheMillelith",
+            "constellation": 4
           }
         ]
       },
@@ -1092,6 +1097,10 @@
             "build": "mg-Mavuika-ScrollOfTheHeroOfCinderCity"
           },
           {
+            "character": "Durin",
+            "build": "mg-Durin-ADayCarvedFromRisingWinds"
+          },
+          {
             "character": "Iansan",
             "build": "mg-Iansan-ScrollOfTheHeroOfCinderCity"
           },
@@ -1102,6 +1111,10 @@
           {
             "character": "TravelerPyro",
             "build": "mg-TravelerPyro-ScrollOfTheHeroOfCinderCity"
+          },
+          {
+            "character": "Citlali",
+            "build": "mg-Citlali-ScrollOfTheHeroOfCinderCity-support"
           },
           {
             "character": "Ororon",
@@ -2834,7 +2847,8 @@
           },
           {
             "character": "Mona",
-            "build": "mg-Mona-TenacityOfTheMillelith"
+            "build": "mg-Mona-TenacityOfTheMillelith",
+            "erFloor": 240
           }
         ]
       },
@@ -2853,6 +2867,10 @@
           {
             "character": "Rosaria",
             "build": "mg-Rosaria-NoblesseOblige"
+          },
+          {
+            "character": "Layla",
+            "build": "mg-Layla-TenacityOfTheMillelith"
           }
         ]
       },
@@ -2920,7 +2938,8 @@
           },
           {
             "character": "Xiangling",
-            "build": "mg-Xiangling-EmblemOfSeveredFate"
+            "build": "mg-Xiangling-EmblemOfSeveredFate",
+            "erFloor": 240
           },
           {
             "character": "Durin",
@@ -3480,6 +3499,10 @@
           {
             "character": "Diona",
             "build": "mg-Diona-NoblesseOblige"
+          },
+          {
+            "character": "Layla",
+            "build": "mg-Layla-TenacityOfTheMillelith"
           }
         ]
       },
@@ -3523,7 +3546,8 @@
         "picks": [
           {
             "character": "KamisatoAyato",
-            "build": "mg-KamisatoAyato-MarechausseeHunter"
+            "build": "mg-KamisatoAyato-MarechausseeHunter",
+            "erFloor": 0
           }
         ]
       },
@@ -4996,6 +5020,11 @@
           {
             "character": "Dehya",
             "build": "mg-Dehya-TenacityOfTheMillelith"
+          },
+          {
+            "character": "Layla",
+            "build": "mg-Layla-TenacityOfTheMillelith",
+            "erFloor": 0
           }
         ]
       },
@@ -6382,6 +6411,10 @@
             "character": "Zhongli"
           },
           {
+            "character": "Baizhu",
+            "build": "mg-Baizhu-OceanHuedClam"
+          },
+          {
             "character": "Mavuika",
             "build": "mg-Mavuika-ScrollOfTheHeroOfCinderCity"
           },
@@ -7539,6 +7572,10 @@
                 "erFloor": 180
               }
             ]
+          },
+          {
+            "character": "Yelan",
+            "build": "mg-Yelan-EmblemOfSeveredFate"
           }
         ]
       },
@@ -8213,7 +8250,8 @@
         "picks": [
           {
             "character": "Bennett",
-            "build": "mg-Bennett-NoblesseOblige"
+            "build": "mg-Bennett-NoblesseOblige",
+            "erFloor": 240
           }
         ]
       },
@@ -9627,10 +9665,6 @@
             "erFloor": 265
           },
           {
-            "character": "Alyosha",
-            "build": "mg-Alyosha-NoblesseOblige"
-          },
-          {
             "character": "Fischl",
             "build": "mg-Fischl-TenacityOfTheMillelith"
           },
@@ -10195,7 +10229,8 @@
         "picks": [
           {
             "character": "YaeMiko",
-            "build": "mg-YaeMiko-GoldenTroupe"
+            "build": "mg-YaeMiko-GoldenTroupe",
+            "erFloor": 0
           }
         ]
       },
@@ -10318,6 +10353,9 @@
           {
             "character": "Xilonen",
             "build": "mg-Xilonen-ScrollOfTheHeroOfCinderCity"
+          },
+          {
+            "character": "Zhongli"
           }
         ]
       }
@@ -10809,7 +10847,14 @@
           {
             "character": "Diona",
             "build": "mg-Diona-TenacityOfTheMillelith",
-            "constellation": 6
+            "constellation": 6,
+            "erFloor": 240,
+            "erFloorAt": [
+              {
+                "constellation": 1,
+                "erFloor": 210
+              }
+            ]
           },
           {
             "character": "Qiqi",
@@ -10836,7 +10881,18 @@
           {
             "character": "Faruzan",
             "build": "mg-Faruzan-ViridescentVenerer",
-            "constellation": 6
+            "erFloor": 250,
+            "erFloorAt": [
+              {
+                "constellation": 6,
+                "erFloor": 210
+              }
+            ]
+          },
+          {
+            "character": "Venti",
+            "build": "mg-Venti-ViridescentVenerer",
+            "erFloor": 180
           },
           {
             "character": "Diona",
@@ -10858,6 +10914,10 @@
             "character": "Jean",
             "build": "mg-Jean-ViridescentVenerer",
             "constellation": 4
+          },
+          {
+            "character": "KaedeharaKazuha",
+            "build": "mg-KaedeharaKazuha-ViridescentVenerer"
           }
         ]
       }

@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "game": "7.3",
+  "sources": {
+    "animeGameData": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce",
+    "miaoPlugin": "e7fa3fef6d102775e63d7824dfdaf0fef70ebe91",
+    "genshinOptimizer": "39eccbe92791c5ca4f43d52dbfc91c93378f6bd0"
+  },
+  "files": {
+    "en.activities": {
+      "path": "en/activities.json",
+      "sha256": "fd8c0ab29be12a4656d7d026b85247e211af14aafe5200cffd790dee8b5f73c8",
+      "size": 28911
+    },
+    "en.collection": {
+      "path": "en/collection.json",
+      "sha256": "275e1a48141bc01cad108e9d53cf0b56fed34d60d2ea1140644f245ba2ca9376",
+      "size": 1370022
+    },
+    "en.names": {
+      "path": "en/names.json",
+      "sha256": "ecac5247b6bd1a2a00a7ae323abd5d4fe99deb5c7a689f3777eabff1d5f90a50",
+      "size": 1800467
+    },
+    "en.overview": {
+      "path": "en/overview.json",
+      "sha256": "27f1db094f8273fe6b53af1f0edd8b1d0299cd2b613db822acf9d40aa817854f",
+      "size": 74650
+    },
+    "en.wishes": {
+      "path": "en/wishes.json",
+      "sha256": "8ab686ae76750942b4424d65d88dcadcb372bedb21375a8b5a86187dbcb91d20",
+      "size": 280003
+    },
+    "game.planner": {
+      "path": "game/planner.json",
+      "sha256": "79492faca380340279084a37e6457a47d66861358de3be9c820fdb445b3f6ed8",
+      "size": 330127
+    },
+    "game.stats": {
+      "path": "game/stats.json",
+      "sha256": "99f2f48f37d12e630595afd78790d81266f0f67562a15d1b79d4a8e184f0ecbf",
+      "size": 156176
+    },
+    "gear.presets": {
+      "path": "gear/presets.json",
+      "sha256": "3a5fd88ecb8d6f12eed465d7805649f1c15969186dbda8f3ce5754b74fd52955",
+      "size": 174433
+    },
+    "gear.teams": {
+      "path": "gear/teams.json",
+      "sha256": "d101ad3dcbce1229f3713a773fa4e2674e1f3ecdfc81515eb9271a4c90eed751",
+      "size": 258989
+    },
+    "zh.activities": {
+      "path": "zh/activities.json",
+      "sha256": "e3688ff6c4a2f8761913c9197106f0c2e9bef5d95aa34e333308ebc804396a8e",
+      "size": 26029
+    },
+    "zh.collection": {
+      "path": "zh/collection.json",
+      "sha256": "9bfd4abe7e5bcabbba70534e7e3a4a71f5723c1a28acf5f2d0900e6cdea20288",
+      "size": 1280779
+    },
+    "zh.names": {
+      "path": "zh/names.json",
+      "sha256": "8a95944a5adfab3d67c13f5e9a9d31ff8e38ae4dba278a6aa588585c4b4280bd",
+      "size": 1626938
+    },
+    "zh.overview": {
+      "path": "zh/overview.json",
+      "sha256": "1d1c94dab5c6433f7a515f945cad3a7fc33ede35a061c887ca459ee4d572008c",
+      "size": 68769
+    },
+    "zh.wishes": {
+      "path": "zh/wishes.json",
+      "sha256": "5e02413776037f438eae2761d6ff7e1c3bc82dd65b5df19c0ff27e4e9f7895c9",
+      "size": 261975
+    }
+  },
+  "code": {
+    "damageRules": {
+      "path": "code/damageRules.ts",
+      "sha256": "70cf10ed8626e8630023076196074d6d57839486e6955c540fd10b0586cb4910",
+      "size": 651907
+    }
+  }
+}

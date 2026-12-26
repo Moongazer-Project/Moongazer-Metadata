@@ -990,37 +990,6 @@
   ],
   "Chongyun": [
     {
-      "id": "mg-Chongyun-NoblesseOblige",
-      "set": "NoblesseOblige",
-      "tags": [
-        "damage",
-        "off-field"
-      ],
-      "mains": {
-        "sands": [
-          "enerRech_",
-          "eleMas",
-          "atk_"
-        ],
-        "goblet": [
-          "atk_",
-          "cryo_dmg_"
-        ],
-        "circlet": [
-          "critRate_",
-          "critDMG_"
-        ]
-      },
-      "erFloor": 115,
-      "weights": {
-        "atk": 75,
-        "cpct": 100,
-        "cdmg": 100,
-        "mastery": 75,
-        "recharge": 50
-      }
-    },
-    {
       "id": "mg-Chongyun-FinaleOfTheDeepGalleries",
       "set": "FinaleOfTheDeepGalleries",
       "tags": [
@@ -1049,6 +1018,129 @@
         "recharge": 50
       },
       "erFloor": 115
+    },
+    {
+      "id": "mg-Chongyun-EmblemOfSeveredFate",
+      "set": "EmblemOfSeveredFate",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Chongyun-GildedDreams",
+      "set": "GildedDreams",
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas",
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "mastery": 75,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Chongyun-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "dmg": 100,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Chongyun-ScrollOfTheHeroOfCinderCity",
+      "set": "ScrollOfTheHeroOfCinderCity",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "cryo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 115,
+      "weights": {
+        "atk": 75,
+        "cpct": 100,
+        "cdmg": 100,
+        "dmg": 100,
+        "recharge": 50
+      }
     }
   ],
   "Citlali": [
@@ -1541,6 +1633,47 @@
       "weights": {
         "hp": 100
       }
+    },
+    {
+      "id": "mg-Dahlia-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "CelestialGift",
+        "EmblemOfSeveredFate",
+        "EmpyreanSojourn",
+        "Scholar",
+        "SilkenMoonsSerenade",
+        "TenacityOfTheMillelith",
+        "TheExile",
+        "VourukashasGlow"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "hp_"
+        ]
+      },
+      "erFloor": 170,
+      "erFloorAt": [
+        {
+          "constellation": 1,
+          "erFloor": 140
+        }
+      ],
+      "weights": {
+        "hp": 100
+      }
     }
   ],
   "Danica": [
@@ -1911,6 +2044,31 @@
       }
     },
     {
+      "id": "mg-Dori-SongOfDaysPast",
+      "set": "SongOfDaysPast",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "hp_"
+        ],
+        "goblet": [
+          "hp_"
+        ],
+        "circlet": [
+          "heal_",
+          "hp_"
+        ]
+      },
+      "erFloor": 180,
+      "weights": {
+        "hp": 100
+      }
+    },
+    {
       "id": "mg-Dori-OceanHuedClam",
       "set": "OceanHuedClam",
       "tags": [
@@ -2215,12 +2373,81 @@
         "cpct": 75,
         "dmg": 100
       }
+    },
+    {
+      "id": "mg-Escoffier-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_",
+          "cryo_dmg_"
+        ],
+        "circlet": [
+          "atk_",
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "erFloor": 150,
+      "erFloorAt": [
+        {
+          "constellation": 4,
+          "erFloor": 120
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "cdmg": 50,
+        "cpct": 75,
+        "dmg": 100
+      }
     }
   ],
   "Eula": [
     {
       "id": "mg-Eula-PaleFlame",
       "set": "PaleFlame",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "physical_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 130,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
+    },
+    {
+      "id": "mg-Eula-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "BloodstainedChivalry",
+        "PaleFlame"
+      ],
+      "pieces": 2,
       "tags": [
         "damage",
         "on-field"
@@ -2922,6 +3149,35 @@
       }
     },
     {
+      "id": "mg-Gorou-TheExile",
+      "set": "TheExile",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "def_",
+          "critRate_",
+          "heal_"
+        ]
+      },
+      "erFloor": 220,
+      "weights": {
+        "cpct": 50,
+        "def": 75,
+        "recharge": 100,
+        "heal": 50
+      }
+    },
+    {
       "id": "mg-Gorou-Instructor",
       "set": "Instructor",
       "tags": [
@@ -3264,6 +3520,35 @@
         "cpct": 100,
         "mastery": 50
       }
+    },
+    {
+      "id": "mg-Ineffa-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 75,
+        "cpct": 75,
+        "mastery": 50
+      }
     }
   ],
   "Jahoda": [
@@ -3455,6 +3740,36 @@
         "off-field"
       ],
       "entry": "冲天转转自动伤害",
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_",
+          "geo_dmg_"
+        ],
+        "circlet": [
+          "def_",
+          "critRate_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "def": 100,
+        "cpct": 100,
+        "cdmg": 100,
+        "recharge": 50
+      }
+    },
+    {
+      "id": "mg-Kachina-ObsidianCodex",
+      "set": "ObsidianCodex",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "entry": "冲天转转主动伤害",
       "mains": {
         "sands": [
           "def_",
@@ -4292,6 +4607,39 @@
         "hp": 100,
         "mastery": 100
       }
+    },
+    {
+      "id": "mg-KukiShinobu-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "AubadeOfMorningstarAndMoon",
+        "FlowerOfParadiseLost",
+        "GildedDreams",
+        "Instructor",
+        "NightOfTheSkysUnveiling",
+        "WanderersTroupe"
+      ],
+      "pieces": 2,
+      "tags": [
+        "damage",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "eleMas"
+        ],
+        "goblet": [
+          "eleMas"
+        ],
+        "circlet": [
+          "eleMas",
+          "heal_"
+        ]
+      },
+      "weights": {
+        "hp": 100,
+        "mastery": 100
+      }
     }
   ],
   "LanYan": [
@@ -4579,6 +4927,35 @@
         "def": 100,
         "mastery": 50
       }
+    },
+    {
+      "id": "mg-Linnea-SilkenMoonsSerenade",
+      "set": "SilkenMoonsSerenade",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "critRate_",
+          "def_",
+          "critDMG_"
+        ]
+      },
+      "weights": {
+        "cdmg": 100,
+        "cpct": 100,
+        "def": 100,
+        "mastery": 50
+      },
+      "entry": "weights"
     }
   ],
   "Lisa": [
@@ -5872,6 +6249,35 @@
         "mastery": 50,
         "recharge": 50
       }
+    },
+    {
+      "id": "mg-Odette-TenacityOfTheMillelith",
+      "set": "TenacityOfTheMillelith",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "weights",
+      "mains": {
+        "sands": [
+          "atk_",
+          "eleMas"
+        ],
+        "goblet": [
+          "atk_",
+          "eleMas"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "weights": {
+        "atk": 100,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 50
+      }
     }
   ],
   "Ororon": [
@@ -6085,6 +6491,54 @@
         "atk": 100,
         "recharge": 55,
         "heal": 100
+      }
+    },
+    {
+      "id": "mg-Qiqi-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_",
+          "heal_"
+        ]
+      },
+      "erFloorAt": [
+        {
+          "constellation": 6,
+          "erFloor": 150
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 55
       }
     }
   ],
@@ -6653,6 +7107,59 @@
         "cdmg": 100,
         "cpct": 100
       }
+    },
+    {
+      "id": "mg-ShikanoinHeizou-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DesertPavilionChronicle",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter",
+        "ViridescentVenerer"
+      ],
+      "pieces": 2,
+      "tags": [
+        "damage",
+        "on-field",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "anemo_dmg_",
+          "atk_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 120,
+      "erFloorAt": [
+        {
+          "constellation": 4
+        }
+      ],
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100
+      }
     }
   ],
   "Sigewinne": [
@@ -6847,6 +7354,59 @@
     {
       "id": "mg-Tartaglia-NymphsDream",
       "set": "NymphsDream",
+      "tags": [
+        "damage",
+        "on-field"
+      ],
+      "mains": {
+        "sands": [
+          "atk_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "hydro_dmg_"
+        ],
+        "circlet": [
+          "critDMG_",
+          "critRate_"
+        ]
+      },
+      "erFloor": 110,
+      "weights": {
+        "atk": 75,
+        "cdmg": 100,
+        "cpct": 100,
+        "mastery": 75
+      }
+    },
+    {
+      "id": "mg-Tartaglia-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "AubadeOfMorningstarAndMoon",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FlowerOfParadiseLost",
+        "FragmentOfHarmonicWhimsy",
+        "GildedDreams",
+        "GladiatorsFinale",
+        "HeartOfDepth",
+        "HeartOfTheFurnace",
+        "Instructor",
+        "NightOfTheSkysUnveiling",
+        "NighttimeWhispersInTheEchoingWoods",
+        "NymphsDream",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter",
+        "WanderersTroupe"
+      ],
+      "pieces": 2,
       "tags": [
         "damage",
         "on-field"
@@ -7284,8 +7844,8 @@
   ],
   "Valeriy": [
     {
-      "id": "mg-Valeriy-NoblesseOblige",
-      "set": "NoblesseOblige",
+      "id": "mg-Valeriy-ADayCarvedFromRisingWinds",
+      "set": "ADayCarvedFromRisingWinds",
       "tags": [
         "support",
         "off-field"
@@ -7315,8 +7875,25 @@
       }
     },
     {
-      "id": "mg-Valeriy-HeartOfTheFurnace",
-      "set": "HeartOfTheFurnace",
+      "id": "mg-Valeriy-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "ADayCarvedFromRisingWinds",
+        "BraveHeart",
+        "DisenchantmentInDeepShadow",
+        "EchoesOfAnOffering",
+        "EpochalAdvent",
+        "FragmentOfHarmonicWhimsy",
+        "GladiatorsFinale",
+        "HeartOfTheFurnace",
+        "NighttimeWhispersInTheEchoingWoods",
+        "ResolutionOfSojourner",
+        "ScarletProof",
+        "ShimenawasReminiscence",
+        "UnfinishedReverie",
+        "VermillionHereafter"
+      ],
+      "pieces": 2,
       "tags": [
         "support",
         "off-field"
@@ -7377,25 +7954,39 @@
       }
     },
     {
-      "id": "mg-Valeriy-Mixed",
-      "set": "Mixed",
-      "sets": [
-        "ADayCarvedFromRisingWinds",
-        "BraveHeart",
-        "DisenchantmentInDeepShadow",
-        "EchoesOfAnOffering",
-        "EpochalAdvent",
-        "FragmentOfHarmonicWhimsy",
-        "GladiatorsFinale",
-        "HeartOfTheFurnace",
-        "NighttimeWhispersInTheEchoingWoods",
-        "ResolutionOfSojourner",
-        "ScarletProof",
-        "ShimenawasReminiscence",
-        "UnfinishedReverie",
-        "VermillionHereafter"
+      "id": "mg-Valeriy-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
       ],
-      "pieces": 2,
+      "entry": "星超导反应伤害增加",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 135,
+      "erFloorAt": [
+        {
+          "constellation": 1
+        }
+      ],
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
+      "id": "mg-Valeriy-HeartOfTheFurnace",
+      "set": "HeartOfTheFurnace",
       "tags": [
         "support",
         "off-field"
@@ -8038,6 +8629,32 @@
       }
     },
     {
+      "id": "mg-Xianyun-NoblesseOblige",
+      "set": "NoblesseOblige",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "entry": "仙力助推下落攻击伤害提升值",
+      "mains": {
+        "sands": [
+          "enerRech_",
+          "atk_"
+        ],
+        "goblet": [
+          "atk_"
+        ],
+        "circlet": [
+          "atk_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "atk": 100,
+        "recharge": 75
+      }
+    },
+    {
       "id": "mg-Xianyun-Mixed",
       "set": "Mixed",
       "sets": [
@@ -8289,6 +8906,31 @@
       },
       "erFloor": 150,
       "weights": {
+        "def": 100
+      }
+    },
+    {
+      "id": "mg-Xilonen-SilkenMoonsSerenade",
+      "set": "SilkenMoonsSerenade",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "def_"
+        ]
+      },
+      "erFloor": 150,
+      "weights": {
+        "cpct": 50,
         "def": 100
       }
     }
@@ -8833,6 +9475,35 @@
     {
       "id": "mg-YunJin-HuskOfOpulentDreams",
       "set": "HuskOfOpulentDreams",
+      "tags": [
+        "support",
+        "off-field"
+      ],
+      "mains": {
+        "sands": [
+          "def_",
+          "enerRech_"
+        ],
+        "goblet": [
+          "def_"
+        ],
+        "circlet": [
+          "def_"
+        ]
+      },
+      "erFloor": 160,
+      "weights": {
+        "def": 100
+      }
+    },
+    {
+      "id": "mg-YunJin-Mixed",
+      "set": "Mixed",
+      "sets": [
+        "EmblemOfSeveredFate",
+        "HuskOfOpulentDreams"
+      ],
+      "pieces": 2,
       "tags": [
         "support",
         "off-field"

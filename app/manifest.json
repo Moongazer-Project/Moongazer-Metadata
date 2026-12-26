@@ -31,8 +31,8 @@
       "size": 1370093
     },
     "en/names.json": {
-      "sha256": "dc45b49b52b427406dbf0d887410b684f1a0827e85445cfd56840585aed76b0f",
-      "size": 1800612
+      "sha256": "b191cb5cc7bdfa602d191b7b23fe2fe99ac29fd6822f1e4bc96669be3dcaf750",
+      "size": 1800600
     },
     "en/overview.json": {
       "sha256": "077925415089e9265c7b31fdcbb34a41967cec2813fda7663422e68e6aa82c96",
@@ -43,7 +43,7 @@
       "size": 280074
     },
     "names.json": {
-      "sha256": "c4a86644702c35cf79c6e2bc15f5d50ead3254c6886c78cd4263c933a80fe3c6",
+      "sha256": "075ea482f2616988d1971554f9eac9a53c6a1177ded4be7cf7dd22c31cde0a87",
       "size": 1627071
     },
     "overview.json": {

@@ -24,8 +24,8 @@
     },
     "en.overview": {
       "path": "en/overview.json",
-      "sha256": "27f1db094f8273fe6b53af1f0edd8b1d0299cd2b613db822acf9d40aa817854f",
-      "size": 74650
+      "sha256": "c1b3e98a06f4389160d14c1ddfc9368e3dcb9389c4c6dc287e0dceb7635713ee",
+      "size": 76789
     },
     "en.wishes": {
       "path": "en/wishes.json",
@@ -69,8 +69,8 @@
     },
     "zh.overview": {
       "path": "zh/overview.json",
-      "sha256": "1d1c94dab5c6433f7a515f945cad3a7fc33ede35a061c887ca459ee4d572008c",
-      "size": 68769
+      "sha256": "1369cb9428f0d4b37e919eaa375d4e95761902832464d5d9835bdc611c57b3b3",
+      "size": 70594
     },
     "zh.wishes": {
       "path": "zh/wishes.json",

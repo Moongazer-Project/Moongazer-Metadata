@@ -19,8 +19,8 @@
     },
     "en.names": {
       "path": "en/names.json",
-      "sha256": "ecac5247b6bd1a2a00a7ae323abd5d4fe99deb5c7a689f3777eabff1d5f90a50",
-      "size": 1800467
+      "sha256": "51bc1a9e29775c32b4f38b80b4ffe48577143a0ca09ebefde8a4f28301a37e13",
+      "size": 1852598
     },
     "en.overview": {
       "path": "en/overview.json",
@@ -39,8 +39,8 @@
     },
     "game.stats": {
       "path": "game/stats.json",
-      "sha256": "99f2f48f37d12e630595afd78790d81266f0f67562a15d1b79d4a8e184f0ecbf",
-      "size": 156176
+      "sha256": "77dc764e6bb14e2c3a8cc586c36aca9fa21f61085aa50faffd1c8d5bef227aaa",
+      "size": 156350
     },
     "gear.presets": {
       "path": "gear/presets.json",
@@ -64,8 +64,8 @@
     },
     "zh.names": {
       "path": "zh/names.json",
-      "sha256": "8a95944a5adfab3d67c13f5e9a9d31ff8e38ae4dba278a6aa588585c4b4280bd",
-      "size": 1626938
+      "sha256": "a7d413c54f79475366bc7a9c82cc6571c49d80ec6922b9cafedd80ae1ef876a5",
+      "size": 1671464
     },
     "zh.overview": {
       "path": "zh/overview.json",

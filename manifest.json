@@ -32,6 +32,11 @@
       "sha256": "8ab686ae76750942b4424d65d88dcadcb372bedb21375a8b5a86187dbcb91d20",
       "size": 280003
     },
+    "game.map": {
+      "path": "game/map.json",
+      "sha256": "9a3f96e18da97d776240ea3c226233b5d77e03049afe16fc6709ca1718c3b9fc",
+      "size": 191879
+    },
     "game.planner": {
       "path": "game/planner.json",
       "sha256": "79492faca380340279084a37e6457a47d66861358de3be9c820fdb445b3f6ed8",
